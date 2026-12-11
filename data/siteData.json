@@ -1,0 +1,3305 @@
+{
+  "googleFontsHref": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&display=swap",
+  "fontVars": {
+    "--font-heading": "\"Fraunces\", Georgia, serif",
+    "--font-body": "\"Nunito Sans\", system-ui, sans-serif"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Fraunces",
+      "weights": [
+        "400",
+        "500",
+        "600",
+        "700",
+        "800"
+      ]
+    },
+    "body": {
+      "family": "Nunito Sans",
+      "weights": [
+        "300",
+        "400",
+        "500",
+        "600",
+        "700",
+        "800"
+      ]
+    }
+  },
+  "NGO": {
+    "site": {
+      "name": "Hope Foundation",
+      "tagline": "Empowering Lives",
+      "url": "https://www.hopefoundation.org",
+      "logo": "/images/logo.png",
+      "logoMark": "/images/logo-mark.png",
+      "logoLight": "/images/logo-light.png",
+      "description": "Hope Foundation is a registered non-profit working in education, healthcare, women empowerment, nutrition and the environment to help families build a dignified, self-reliant future.",
+      "keywords": [
+        "NGO",
+        "non-profit",
+        "donate online",
+        "education for children",
+        "women empowerment",
+        "healthcare camps",
+        "volunteer",
+        "charity USA",
+        "Hope Foundation"
+      ],
+      "phone": "+1 00000 00000",
+      "email": "info@xyz.com",
+      "address": "123 Main Street, Suite 400, Austin, TX 78701, USA",
+      "registration": "Registered 501(c)(3) public charity | EIN 00-0000000 (sample)",
+      "foundingYear": 2012,
+      "socials": {
+        "facebook": "https://facebook.com/",
+        "instagram": "https://instagram.com/",
+        "youtube": "https://youtube.com/",
+        "x": "https://x.com/"
+      },
+      "ogImage": "/images/hero-green-fields.webp"
+    },
+    "fonts": {
+      "heading": {
+        "family": "Fraunces",
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700",
+          "800"
+        ]
+      },
+      "body": {
+        "family": "Nunito Sans",
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800"
+        ]
+      }
+    },
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "NGOHeader1",
+          "Footer": "NGOFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "NGOHomeHero1"
+              },
+              {
+                "key": "Stats",
+                "component": "NGOStats1"
+              },
+              {
+                "key": "About",
+                "component": "NGOAbout1"
+              },
+              {
+                "key": "Programs",
+                "component": "NGOPrograms1"
+              },
+              {
+                "key": "FeaturedProjects",
+                "component": "NGOFeaturedProjects1"
+              },
+              {
+                "key": "WorkProcess",
+                "component": "NGOWorkProcess1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "NGOWhyChooseUs1"
+              },
+              {
+                "key": "CTA",
+                "component": "NGOCTA1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "NGOTestimonials1"
+              },
+              {
+                "key": "Partners",
+                "component": "NGOPartners1"
+              },
+              {
+                "key": "Newsletter",
+                "component": "NGONewsletter1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "About": {
+        "variants": {
+          "NGOAbout1": {
+            "badge": "Who We Are",
+            "title": "A small act of kindness can",
+            "highlight": "change a whole life",
+            "paragraphs": [
+              "Hope Foundation began in 2012 in Austin, Texas, with one community classroom and a handful of volunteers. Today we work across 120+ villages and urban settlements, partnering with families, schools, clinics and local leaders.",
+              "We believe lasting change is built with communities, not for them. That is why every program is designed with local people, run by local people, and measured in real outcomes."
+            ],
+            "checklist": [
+              "Registered 501(c)(3) tax-exempt public charity",
+              "92 cents of every dollar go directly to programs",
+              "Independent annual audit, published every year",
+              "Volunteer-powered, community-owned"
+            ],
+            "images": {
+              "main": "/images/village-study.webp",
+              "small": "/images/kids-smiles.webp"
+            },
+            "badgeCard": {
+              "number": "12+",
+              "label": "Years of service"
+            },
+            "cta": {
+              "text": "Read Our Story",
+              "link": "/our-story"
+            },
+            "founder": {
+              "name": "Anita Verma",
+              "role": "Founder & Managing Trustee",
+              "quote": "Hope is not a feeling, it is a daily habit of showing up."
+            }
+          }
+        }
+      },
+      "CTA": {
+        "variants": {
+          "NGOCTA1": {
+            "image": "/images/kids-assembly.webp",
+            "badge": "Join The Movement",
+            "title": "Be the reason someone",
+            "highlight": "smiles today",
+            "text": "Donate, volunteer or fundraise with us. No act of kindness is too small when thousands stand together.",
+            "primary": {
+              "text": "Donate Now",
+              "link": "/donate"
+            },
+            "secondary": {
+              "text": "Volunteer With Us",
+              "link": "/volunteer"
+            }
+          }
+        }
+      },
+      "FeaturedProjects": {
+        "variants": {
+          "NGOFeaturedProjects1": {
+            "badge": "Urgent Needs",
+            "title": "Fund a project,",
+            "highlight": "see it come alive",
+            "description": "Every project below has a clear goal, a local team and regular updates for donors.",
+            "button": "Donate to this project",
+            "viewAll": {
+              "text": "View all projects",
+              "link": "/projects"
+            }
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "NGOHomeHero1": {
+            "slides": [
+              {
+                "id": 1,
+                "image": "/images/village-study.webp",
+                "alt": "Children studying outdoors beside a village home with green hills behind",
+                "badge": "Since 2012 · 120+ villages",
+                "title": "Every child deserves a",
+                "highlight": "brighter tomorrow",
+                "text": "We bring education, healthcare and livelihoods to families who need it most, one village at a time."
+              },
+              {
+                "id": 2,
+                "image": "/images/kids-learning.webp",
+                "alt": "Children drawing together at colourful tables",
+                "badge": "Education for all",
+                "title": "Learning that",
+                "highlight": "opens every door",
+                "text": "Our community classrooms, libraries and digital labs keep 12,000+ children in school and thriving."
+              },
+              {
+                "id": 3,
+                "image": "/images/women-steps.webp",
+                "alt": "Women sharing a moment together on temple steps",
+                "badge": "Women lead the way",
+                "title": "When a woman rises,",
+                "highlight": "a whole village rises",
+                "text": "Skill training, savings groups and micro-enterprise support that turn talent into steady income."
+              }
+            ],
+            "primaryCta": {
+              "text": "Donate Now",
+              "link": "/donate"
+            },
+            "secondaryCta": {
+              "text": "Become a Volunteer",
+              "link": "/volunteer"
+            },
+            "floatingCard": {
+              "number": "12,400+",
+              "label": "Children in school"
+            }
+          }
+        }
+      },
+      "Newsletter": {
+        "variants": {
+          "NGONewsletter1": {
+            "title": "Get stories of hope in your inbox",
+            "text": "A short monthly letter with impact numbers, field stories and easy ways to help. No spam, ever.",
+            "placeholder": "Enter your email",
+            "button": "Subscribe"
+          }
+        }
+      },
+      "Partners": {
+        "variants": {
+          "NGOPartners1": {
+            "badge": "Our Partners",
+            "title": "Together we",
+            "highlight": "go further",
+            "items": [
+              "Sunrise Industries",
+              "GreenLeaf Trust",
+              "Bright Minds Academy",
+              "CarePlus Hospitals",
+              "Nova Bank",
+              "Rotary Friends",
+              "Kisan Mitra",
+              "Digital Futures Lab"
+            ]
+          }
+        }
+      },
+      "Programs": {
+        "variants": {
+          "NGOPrograms1": {
+            "badge": "What We Do",
+            "title": "Programs that",
+            "highlight": "create lasting change",
+            "description": "Six focus areas, one mission: help every family move from surviving to thriving.",
+            "readMore": "Learn more"
+          }
+        }
+      },
+      "SiteChrome": {
+        "variants": {
+          "NGOHeader1": {
+            "announcement": "Every $50 you give feeds a child for a month. Be part of the change.",
+            "announcementLink": {
+              "text": "Donate now",
+              "link": "/donate"
+            },
+            "navLinks": [
+              {
+                "name": "Home",
+                "path": "/"
+              },
+              {
+                "name": "About",
+                "path": "/about",
+                "children": [
+                  {
+                    "name": "About Us",
+                    "path": "/about",
+                    "desc": "Who we are and what we believe"
+                  },
+                  {
+                    "name": "Our Story",
+                    "path": "/our-story",
+                    "desc": "A decade of hope, year by year"
+                  },
+                  {
+                    "name": "Mission & Vision",
+                    "path": "/mission-vision",
+                    "desc": "The future we are building"
+                  },
+                  {
+                    "name": "Our Team",
+                    "path": "/team",
+                    "desc": "The people behind the work"
+                  },
+                  {
+                    "name": "Partners",
+                    "path": "/partners",
+                    "desc": "Organisations who walk with us"
+                  },
+                  {
+                    "name": "Careers",
+                    "path": "/careers",
+                    "desc": "Join the Hope family"
+                  }
+                ]
+              },
+              {
+                "name": "Programs",
+                "path": "/programs",
+                "children": [
+                  {
+                    "name": "Education",
+                    "path": "/programs/education",
+                    "desc": "Learning for every child"
+                  },
+                  {
+                    "name": "Healthcare",
+                    "path": "/programs/healthcare",
+                    "desc": "Camps, checkups and care"
+                  },
+                  {
+                    "name": "Women Empowerment",
+                    "path": "/programs/women-empowerment",
+                    "desc": "Skills, savings, leadership"
+                  },
+                  {
+                    "name": "Green Earth",
+                    "path": "/programs/green-earth",
+                    "desc": "Trees, clean-ups, climate action"
+                  },
+                  {
+                    "name": "Food & Nutrition",
+                    "path": "/programs/food-nutrition",
+                    "desc": "No child sleeps hungry"
+                  },
+                  {
+                    "name": "Skills & Livelihood",
+                    "path": "/programs/skills-livelihood",
+                    "desc": "From training to a steady income"
+                  }
+                ]
+              },
+              {
+                "name": "Impact",
+                "path": "/impact",
+                "children": [
+                  {
+                    "name": "Our Impact",
+                    "path": "/impact",
+                    "desc": "Numbers that matter"
+                  },
+                  {
+                    "name": "Projects",
+                    "path": "/projects",
+                    "desc": "Fund a project directly"
+                  },
+                  {
+                    "name": "Success Stories",
+                    "path": "/success-stories",
+                    "desc": "Lives that changed"
+                  },
+                  {
+                    "name": "Reports",
+                    "path": "/reports",
+                    "desc": "Annual reports & transparency"
+                  }
+                ]
+              },
+              {
+                "name": "Get Involved",
+                "path": "/volunteer",
+                "children": [
+                  {
+                    "name": "Volunteer",
+                    "path": "/volunteer",
+                    "desc": "Give your time and skills"
+                  },
+                  {
+                    "name": "Sponsor a Child",
+                    "path": "/sponsor-a-child",
+                    "desc": "Change one life, fully"
+                  },
+                  {
+                    "name": "Events",
+                    "path": "/events",
+                    "desc": "Join us on the ground"
+                  }
+                ]
+              },
+              {
+                "name": "Media",
+                "path": "/blog",
+                "children": [
+                  {
+                    "name": "Blog",
+                    "path": "/blog",
+                    "desc": "Stories & updates"
+                  },
+                  {
+                    "name": "Gallery",
+                    "path": "/gallery",
+                    "desc": "Moments from the field"
+                  },
+                  {
+                    "name": "Press & Media",
+                    "path": "/media",
+                    "desc": "Press releases and brand kit"
+                  }
+                ]
+              },
+              {
+                "name": "Contact",
+                "path": "/contact"
+              }
+            ],
+            "button": {
+              "text": "Donate Now",
+              "link": "/donate"
+            }
+          },
+          "NGOFooter1": {
+            "about": "We are a people-powered non-profit helping children learn, women earn, families stay healthy and communities thrive. Every dollar is accounted for, every story is real.",
+            "columns": [
+              {
+                "title": "Quick Links",
+                "links": [
+                  {
+                    "name": "About Us",
+                    "path": "/about"
+                  },
+                  {
+                    "name": "Our Story",
+                    "path": "/our-story"
+                  },
+                  {
+                    "name": "Our Team",
+                    "path": "/team"
+                  },
+                  {
+                    "name": "Impact",
+                    "path": "/impact"
+                  },
+                  {
+                    "name": "Blog",
+                    "path": "/blog"
+                  },
+                  {
+                    "name": "Contact",
+                    "path": "/contact"
+                  }
+                ]
+              },
+              {
+                "title": "Our Programs",
+                "links": [
+                  {
+                    "name": "Education",
+                    "path": "/programs/education"
+                  },
+                  {
+                    "name": "Healthcare",
+                    "path": "/programs/healthcare"
+                  },
+                  {
+                    "name": "Women Empowerment",
+                    "path": "/programs/women-empowerment"
+                  },
+                  {
+                    "name": "Green Earth",
+                    "path": "/programs/green-earth"
+                  },
+                  {
+                    "name": "Food & Nutrition",
+                    "path": "/programs/food-nutrition"
+                  },
+                  {
+                    "name": "Skills & Livelihood",
+                    "path": "/programs/skills-livelihood"
+                  }
+                ]
+              },
+              {
+                "title": "Get Involved",
+                "links": [
+                  {
+                    "name": "Donate",
+                    "path": "/donate"
+                  },
+                  {
+                    "name": "Volunteer",
+                    "path": "/volunteer"
+                  },
+                  {
+                    "name": "Sponsor a Child",
+                    "path": "/sponsor-a-child"
+                  },
+                  {
+                    "name": "Events",
+                    "path": "/events"
+                  },
+                  {
+                    "name": "Partners",
+                    "path": "/partners"
+                  },
+                  {
+                    "name": "Careers",
+                    "path": "/careers"
+                  }
+                ]
+              }
+            ],
+            "legal": [
+              {
+                "name": "Privacy Policy",
+                "path": "/privacy-policy"
+              },
+              {
+                "name": "Terms & Conditions",
+                "path": "/terms"
+              },
+              {
+                "name": "Reports",
+                "path": "/reports"
+              },
+              {
+                "name": "FAQ",
+                "path": "/faq"
+              }
+            ],
+            "copyright": "Hope Foundation. All rights reserved.",
+            "taxNote": "Hope Foundation is a 501(c)(3) non-profit (EIN 00-0000000). Donations are tax-deductible to the extent allowed by law."
+          }
+        }
+      },
+      "Stats": {
+        "variants": {
+          "NGOStats1": {
+            "items": [
+              {
+                "value": 12400,
+                "suffix": "+",
+                "label": "Children educated",
+                "icon": "graduation"
+              },
+              {
+                "value": 86000,
+                "suffix": "+",
+                "label": "Patients treated",
+                "icon": "heart"
+              },
+              {
+                "value": 3200,
+                "suffix": "+",
+                "label": "Women entrepreneurs",
+                "icon": "users"
+              },
+              {
+                "value": 120,
+                "suffix": "+",
+                "label": "Villages reached",
+                "icon": "map"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "NGOTestimonials1": {
+            "badge": "Voices of Hope",
+            "title": "Stories from the",
+            "highlight": "people we serve",
+            "items": [
+              {
+                "id": 1,
+                "name": "Sunita Devi",
+                "role": "Self-help group leader, Rampur",
+                "comment": "I used to depend on daily wages. After the tailoring course and a small loan, I now run my own unit and employ four other women from my village.",
+                "rating": 5,
+                "image": "/images/women-circle.webp"
+              },
+              {
+                "id": 2,
+                "name": "Rahul Meena",
+                "role": "Class 10 student, Alwar",
+                "comment": "The evening classes and the library gave me a quiet place to study. I scored 88% and I am the first in my family to plan for college.",
+                "rating": 5,
+                "image": "/images/kids-smiles.webp"
+              },
+              {
+                "id": 3,
+                "name": "Dr. Kavita Sharma",
+                "role": "Volunteer physician",
+                "comment": "Few organisations are this organised on the ground. Patients are screened, followed up and referred without any fuss. It is a joy to serve with them.",
+                "rating": 5,
+                "image": "/images/health-checkup.webp"
+              },
+              {
+                "id": 4,
+                "name": "Mohit Arora",
+                "role": "Monthly donor since 2019",
+                "comment": "I get a short update each month with photos and numbers. That honesty is the reason I increased my monthly gift twice.",
+                "rating": 5,
+                "image": "/images/community-meeting.webp"
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "NGOWhyChooseUs1": {
+            "badge": "Why Donate With Us",
+            "title": "Your trust,",
+            "highlight": "our responsibility",
+            "description": "Transparent, efficient and rooted in communities, here is why 9,000+ donors give to Hope Foundation again and again.",
+            "image": "/images/volunteers-teamwork.webp",
+            "imageSecondary": "/images/women-circle.webp",
+            "items": [
+              {
+                "icon": "shield",
+                "title": "100% Transparent",
+                "text": "Audited accounts, utilisation certificates and photo updates for every project."
+              },
+              {
+                "icon": "percent",
+                "title": "92% to Programs",
+                "text": "Lean operations keep overheads low so your gift reaches the people it is meant for."
+              },
+              {
+                "icon": "users",
+                "title": "Community Owned",
+                "text": "Local committees lead each program, so impact continues long after we step back."
+              },
+              {
+                "icon": "receipt",
+                "title": "Tax Benefits",
+                "text": "An instant tax receipt on every eligible donation, sent straight to your inbox."
+              }
+            ]
+          }
+        }
+      },
+      "WorkProcess": {
+        "variants": {
+          "NGOWorkProcess1": {
+            "badge": "How We Work",
+            "title": "From your donation to",
+            "highlight": "a changed life",
+            "steps": [
+              {
+                "icon": "search",
+                "title": "Listen & Identify",
+                "text": "Local volunteers survey needs door to door so we solve real problems, not assumed ones."
+              },
+              {
+                "icon": "clipboard",
+                "title": "Plan Together",
+                "text": "Communities co-design each project with clear goals, budgets and timelines."
+              },
+              {
+                "icon": "hands",
+                "title": "Act on the Ground",
+                "text": "Trained field teams and volunteers deliver classes, camps, kits and training."
+              },
+              {
+                "icon": "chart",
+                "title": "Measure & Report",
+                "text": "We track outcomes, audit every dollar and share results openly with donors."
+              }
+            ]
+          }
+        }
+      },
+      "AboutPage": {
+        "variants": {
+          "NGOAboutPage1": {
+            "badge": "About Us",
+            "title": "We exist so that no family is",
+            "highlight": "left behind",
+            "paragraphs": [
+              "Hope Foundation is a registered non-profit working across education, healthcare, women empowerment, nutrition and the environment. We partner with local communities to create solutions that last.",
+              "Our work began with a single evening class for children whose parents worked in fields and brick kilns. Seeing those children learn to read changed how we think about development: lasting change starts with dignity and opportunity.",
+              "Today, more than 180 staff and 2,400 trained volunteers work shoulder to shoulder with villages, schools and local governments. We measure success not by how much we do, but by how many families no longer need us."
+            ],
+            "images": {
+              "main": "/images/kids-learning.webp",
+              "small": "/images/health-checkup.webp",
+              "third": "/images/women-craft.webp"
+            },
+            "values": {
+              "badge": "Our Values",
+              "title": "What we",
+              "highlight": "stand for",
+              "items": [
+                {
+                  "icon": "heart",
+                  "title": "Compassion",
+                  "text": "We lead with empathy and treat every person with respect."
+                },
+                {
+                  "icon": "shield",
+                  "title": "Integrity",
+                  "text": "We do what we say and publish what we spend."
+                },
+                {
+                  "icon": "users",
+                  "title": "Community First",
+                  "text": "Local people design, own and lead the change."
+                },
+                {
+                  "icon": "sprout",
+                  "title": "Sustainability",
+                  "text": "We build solutions that outlast any single project."
+                },
+                {
+                  "icon": "scale",
+                  "title": "Equity",
+                  "text": "We reach the last person in the line first."
+                },
+                {
+                  "icon": "spark",
+                  "title": "Innovation",
+                  "text": "We test, learn and keep improving what works."
+                }
+              ]
+            },
+            "accreditation": {
+              "title": "Recognised & Accountable",
+              "items": [
+                "IRS 501(c)(3) public charity status",
+                "Registered with the state charity registry",
+                "Annual statutory audit",
+                "Form 990 published every year"
+              ]
+            }
+          }
+        }
+      },
+      "MissionVision": {
+        "variants": {
+          "NGOMissionVision1": {
+            "cards": [
+              {
+                "icon": "target",
+                "title": "Our Mission",
+                "text": "To empower underserved children, women and families with education, healthcare, nutrition and livelihood opportunities so they can live with dignity and self-reliance.",
+                "image": "/images/kids-learning.webp"
+              },
+              {
+                "icon": "eye",
+                "title": "Our Vision",
+                "text": "A just and compassionate world where every person, whatever their background, has the opportunity to learn, earn and live a healthy life.",
+                "image": "/images/hero-green-fields.webp"
+              }
+            ],
+            "goalsBadge": "2030 Goals",
+            "goalsTitle": "Where we are",
+            "goalsHighlight": "headed",
+            "goals": [
+              {
+                "value": 50000,
+                "suffix": "",
+                "label": "Children in quality education"
+              },
+              {
+                "value": 300,
+                "suffix": "",
+                "label": "Villages with health access"
+              },
+              {
+                "value": 15000,
+                "suffix": "",
+                "label": "Women running enterprises"
+              },
+              {
+                "value": 1000000,
+                "suffix": "",
+                "label": "Trees planted and nurtured"
+              }
+            ],
+            "pillars": {
+              "badge": "Our Approach",
+              "title": "How we",
+              "highlight": "create change",
+              "items": [
+                {
+                  "icon": "ear",
+                  "title": "Listen first",
+                  "text": "Needs are mapped with the community before any project begins."
+                },
+                {
+                  "icon": "link",
+                  "title": "Partner locally",
+                  "text": "Schools, panchayats and local leaders co-own every program."
+                },
+                {
+                  "icon": "layers",
+                  "title": "Think long-term",
+                  "text": "We stay until communities can sustain the change themselves."
+                }
+              ]
+            }
+          }
+        }
+      },
+      "OurStory": {
+        "variants": {
+          "NGOOurStory1": {
+            "badge": "Our Journey",
+            "title": "Twelve years of",
+            "highlight": "showing up",
+            "intro": "Every milestone below started with a conversation under a tree, a volunteer who stayed late, or a donor who believed in a small idea.",
+            "timeline": [
+              {
+                "year": "2012",
+                "title": "A classroom under a neem tree",
+                "text": "Anita Verma and five volunteers start evening classes for 28 children in a village near Alwar.",
+                "image": "/images/village-study.webp"
+              },
+              {
+                "year": "2014",
+                "title": "Registered as Hope Foundation",
+                "text": "We become a registered society and open our first community library with 1,500 donated books.",
+                "image": "/images/girls-reading.webp"
+              },
+              {
+                "year": "2016",
+                "title": "First health camp",
+                "text": "Partnering with local doctors, we screen 1,800 people in a single weekend and start monthly camps.",
+                "image": "/images/health-checkup.webp"
+              },
+              {
+                "year": "2018",
+                "title": "Shakti women's groups",
+                "text": "120 self-help groups form, with savings, skills training and first micro-loans for women.",
+                "image": "/images/women-circle.webp"
+              },
+              {
+                "year": "2020",
+                "title": "Relief during the pandemic",
+                "text": "Our volunteers distribute 400,000 meals and 60,000 ration and hygiene kits.",
+                "image": "/images/community-meeting.webp"
+              },
+              {
+                "year": "2022",
+                "title": "Green Earth launches",
+                "text": "A tree plantation and clean-up drive mobilises 8,000 volunteers across 14 districts.",
+                "image": "/images/volunteers-cleanup.webp"
+              },
+              {
+                "year": "2024",
+                "title": "12,000 children in school",
+                "text": "Digital labs and scholarships help us cross a landmark: 12,000 children learning with us.",
+                "image": "/images/computer-class.webp"
+              },
+              {
+                "year": "Today",
+                "title": "120+ villages and growing",
+                "text": "Our next goal: reach 300 villages and 50,000 children by 2030.",
+                "image": "/images/hero-green-fields.webp"
+              }
+            ]
+          }
+        }
+      },
+      "PageHeroes": {
+        "variants": {
+          "NGOPageHeroes1": {
+            "about": {
+              "title": "About",
+              "highlight": "Hope Foundation",
+              "subtitle": "A people-powered non-profit building dignified futures since 2012.",
+              "image": "/images/hero-classroom.webp"
+            },
+            "ourStory": {
+              "title": "Our",
+              "highlight": "Story",
+              "subtitle": "From one classroom to 120 villages: the journey so far.",
+              "image": "/images/village-study.webp"
+            },
+            "missionVision": {
+              "title": "Mission &",
+              "highlight": "Vision",
+              "subtitle": "The purpose that guides every decision we take.",
+              "image": "/images/hero-green-fields.webp"
+            },
+            "team": {
+              "title": "Meet Our",
+              "highlight": "Team",
+              "subtitle": "Trustees, staff and volunteers who show up every single day.",
+              "image": "/images/community-meeting.webp"
+            },
+            "partners": {
+              "title": "Our",
+              "highlight": "Partners",
+              "subtitle": "Companies, institutions and individuals who make our work possible.",
+              "image": "/images/volunteers-build.webp"
+            },
+            "careers": {
+              "title": "Careers at",
+              "highlight": "Hope",
+              "subtitle": "Build a meaningful career that changes lives.",
+              "image": "/images/women-circle.webp"
+            },
+            "programs": {
+              "title": "Our",
+              "highlight": "Programs",
+              "subtitle": "Six focus areas, one shared mission.",
+              "image": "/images/kids-learning.webp"
+            },
+            "projects": {
+              "title": "Our",
+              "highlight": "Projects",
+              "subtitle": "Choose a cause and watch it come alive.",
+              "image": "/images/farmers-field.webp"
+            },
+            "impact": {
+              "title": "Our",
+              "highlight": "Impact",
+              "subtitle": "Measured outcomes, honest numbers.",
+              "image": "/images/school-children.webp"
+            },
+            "successStories": {
+              "title": "Success",
+              "highlight": "Stories",
+              "subtitle": "Real people. Real change. Real hope.",
+              "image": "/images/women-craft.webp"
+            },
+            "reports": {
+              "title": "Reports &",
+              "highlight": "Transparency",
+              "subtitle": "Every dollar accounted for, every year.",
+              "image": "/images/community-meeting.webp"
+            },
+            "volunteer": {
+              "title": "Become a",
+              "highlight": "Volunteer",
+              "subtitle": "Your time and skills can change a life.",
+              "image": "/images/volunteers-cleanup.webp"
+            },
+            "sponsor": {
+              "title": "Sponsor a",
+              "highlight": "Child",
+              "subtitle": "Support one child's education, health and nutrition.",
+              "image": "/images/kids-smiles.webp"
+            },
+            "events": {
+              "title": "Upcoming",
+              "highlight": "Events",
+              "subtitle": "Join us on the ground, online or in your city.",
+              "image": "/images/community-meeting.webp"
+            },
+            "gallery": {
+              "title": "Photo",
+              "highlight": "Gallery",
+              "subtitle": "Moments of joy, effort and hope from the field.",
+              "image": "/images/hero-women-festival.webp"
+            },
+            "blog": {
+              "title": "Stories &",
+              "highlight": "Updates",
+              "subtitle": "News, ideas and field notes from our team.",
+              "image": "/images/girls-reading.webp"
+            },
+            "media": {
+              "title": "Press &",
+              "highlight": "Media",
+              "subtitle": "Press releases, brand assets and media contacts.",
+              "image": "/images/garden-visit.webp"
+            },
+            "faq": {
+              "title": "Frequently Asked",
+              "highlight": "Questions",
+              "subtitle": "Quick answers about donating, volunteering and our work.",
+              "image": "/images/computer-class.webp"
+            },
+            "contact": {
+              "title": "Contact",
+              "highlight": "Us",
+              "subtitle": "We would love to hear from you.",
+              "image": "/images/kids-assembly.webp"
+            },
+            "donate": {
+              "title": "Donate",
+              "highlight": "Today",
+              "subtitle": "Your gift turns into meals, classrooms and care within days.",
+              "image": "/images/food-relief.webp"
+            },
+            "thankYou": {
+              "title": "Thank",
+              "highlight": "You",
+              "subtitle": "",
+              "image": "/images/kids-smiles.webp"
+            },
+            "privacy": {
+              "title": "Privacy",
+              "highlight": "Policy",
+              "subtitle": "How we collect, use and protect your information.",
+              "image": "/images/hero-classroom.webp"
+            },
+            "terms": {
+              "title": "Terms &",
+              "highlight": "Conditions",
+              "subtitle": "Please read these terms before using our website.",
+              "image": "/images/hero-classroom.webp"
+            }
+          }
+        }
+      },
+      "ProgramsData": {
+        "variants": {
+          "NGOProgramsData1": {
+            "items": [
+              {
+                "slug": "education",
+                "title": "Education",
+                "tagline": "Learning for every child",
+                "icon": "graduation",
+                "image": "/images/kids-learning.webp",
+                "hero": "/images/hero-classroom.webp",
+                "short": "Community classrooms, libraries, scholarships and digital labs that keep children in school and learning well.",
+                "paragraphs": [
+                  "Education is the surest route out of poverty, yet millions of children still drop out before Class 8. Our Education program removes the barriers: distance, cost, language and a lack of support at home.",
+                  "Through evening learning centres, school-readiness classes, libraries and computer labs, we help first-generation learners catch up, stay in school and dream bigger."
+                ],
+                "highlights": [
+                  {
+                    "title": "Learning Centres",
+                    "text": "120 community classrooms with trained teachers.",
+                    "icon": "school"
+                  },
+                  {
+                    "title": "Scholarships",
+                    "text": "Fees, books and uniforms for 2,100 students.",
+                    "icon": "award"
+                  },
+                  {
+                    "title": "Digital Labs",
+                    "text": "Basic computer skills for 6,000 students.",
+                    "icon": "laptop"
+                  },
+                  {
+                    "title": "Libraries",
+                    "text": "42 village libraries with 60,000 books.",
+                    "icon": "book"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": 12400,
+                    "suffix": "+",
+                    "label": "Children enrolled"
+                  },
+                  {
+                    "value": 96,
+                    "suffix": "%",
+                    "label": "Retention rate"
+                  },
+                  {
+                    "value": 120,
+                    "suffix": "",
+                    "label": "Learning centres"
+                  }
+                ],
+                "gallery": [
+                  "/images/school-children.webp",
+                  "/images/science-lab.webp",
+                  "/images/girls-reading.webp"
+                ]
+              },
+              {
+                "slug": "healthcare",
+                "title": "Healthcare",
+                "tagline": "Care that reaches every doorstep",
+                "icon": "heart",
+                "image": "/images/health-checkup.webp",
+                "hero": "/images/health-checkup.webp",
+                "short": "Free health camps, maternal care, eye and dental screening, and a trained network of community health workers.",
+                "paragraphs": [
+                  "In remote villages, a simple fever can become an emergency because the nearest clinic is hours away. We bring doctors, diagnostics and medicines to the doorstep and train local women as health workers.",
+                  "Our camps, mobile clinics and referral partnerships ensure patients are screened early, treated properly and followed up until they recover."
+                ],
+                "highlights": [
+                  {
+                    "title": "Health Camps",
+                    "text": "Monthly camps across 60 locations.",
+                    "icon": "stethoscope"
+                  },
+                  {
+                    "title": "Eye Care",
+                    "text": "14,000 cataract and vision screenings.",
+                    "icon": "eye"
+                  },
+                  {
+                    "title": "Mother & Child",
+                    "text": "Safe deliveries and immunisation support.",
+                    "icon": "baby"
+                  },
+                  {
+                    "title": "Health Workers",
+                    "text": "320 women trained as community health champions.",
+                    "icon": "users"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": 86000,
+                    "suffix": "+",
+                    "label": "Patients treated"
+                  },
+                  {
+                    "value": 640,
+                    "suffix": "",
+                    "label": "Health camps held"
+                  },
+                  {
+                    "value": 14000,
+                    "suffix": "+",
+                    "label": "Eye screenings"
+                  }
+                ],
+                "gallery": [
+                  "/images/health-checkup.webp",
+                  "/images/community-meeting.webp",
+                  "/images/kids-assembly.webp"
+                ]
+              },
+              {
+                "slug": "women-empowerment",
+                "title": "Women Empowerment",
+                "tagline": "Skills, savings, leadership",
+                "icon": "flower",
+                "image": "/images/women-craft.webp",
+                "hero": "/images/hero-women-festival.webp",
+                "short": "Self-help groups, skills training and micro-enterprise support that help women earn, save and lead.",
+                "paragraphs": [
+                  "When women earn, families eat better, children stay in school and entire communities become more resilient. Our Shakti program organises women into self-help groups and helps them start and grow small businesses.",
+                  "From tailoring and embroidery to dairy and food processing, we provide training, tools, market linkages and small loans, along with confidence and leadership coaching."
+                ],
+                "highlights": [
+                  {
+                    "title": "Self-Help Groups",
+                    "text": "320 groups with 4,800 active members.",
+                    "icon": "users"
+                  },
+                  {
+                    "title": "Micro-Enterprise",
+                    "text": "3,200 women running their own units.",
+                    "icon": "store"
+                  },
+                  {
+                    "title": "Financial Literacy",
+                    "text": "Savings, credit and digital payments.",
+                    "icon": "wallet"
+                  },
+                  {
+                    "title": "Leadership",
+                    "text": "Training for panchayat and committee roles.",
+                    "icon": "megaphone"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": 3200,
+                    "suffix": "+",
+                    "label": "Women entrepreneurs"
+                  },
+                  {
+                    "value": 320,
+                    "suffix": "",
+                    "label": "Self-help groups"
+                  },
+                  {
+                    "value": 300,
+                    "suffix": "K",
+                    "label": "Savings mobilised ($)"
+                  }
+                ],
+                "gallery": [
+                  "/images/women-craft.webp",
+                  "/images/women-circle.webp",
+                  "/images/women-steps.webp"
+                ]
+              },
+              {
+                "slug": "green-earth",
+                "title": "Green Earth",
+                "tagline": "Healthy planet, healthy people",
+                "icon": "leaf",
+                "image": "/images/garden-visit.webp",
+                "hero": "/images/hero-green-fields.webp",
+                "short": "Tree plantation, clean-up drives, water conservation and climate education led by local volunteers.",
+                "paragraphs": [
+                  "Climate change hits the poorest first: failed crops, polluted water and extreme heat. Green Earth mobilises communities to plant trees, restore water bodies and manage waste.",
+                  "We train school eco-clubs, support farmers with sustainable practices and organise regular clean-up drives so that people take pride in their surroundings."
+                ],
+                "highlights": [
+                  {
+                    "title": "Tree Plantation",
+                    "text": "120,000 saplings planted and nurtured.",
+                    "icon": "tree"
+                  },
+                  {
+                    "title": "Clean-Up Drives",
+                    "text": "480 drives with 8,000 volunteers.",
+                    "icon": "recycle"
+                  },
+                  {
+                    "title": "Water Conservation",
+                    "text": "36 ponds and check-dams restored.",
+                    "icon": "droplet"
+                  },
+                  {
+                    "title": "Eco-Clubs",
+                    "text": "90 school clubs teaching sustainability.",
+                    "icon": "sprout"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": 120000,
+                    "suffix": "+",
+                    "label": "Trees planted"
+                  },
+                  {
+                    "value": 480,
+                    "suffix": "",
+                    "label": "Clean-up drives"
+                  },
+                  {
+                    "value": 36,
+                    "suffix": "",
+                    "label": "Water bodies restored"
+                  }
+                ],
+                "gallery": [
+                  "/images/garden-visit.webp",
+                  "/images/farmers-field.webp",
+                  "/images/volunteers-cleanup.webp"
+                ]
+              },
+              {
+                "slug": "food-nutrition",
+                "title": "Food & Nutrition",
+                "tagline": "No child sleeps hungry",
+                "icon": "wheat",
+                "image": "/images/food-relief.webp",
+                "hero": "/images/food-relief.webp",
+                "short": "Nutritious meals, ration kits and kitchen gardens for children, mothers and vulnerable families.",
+                "paragraphs": [
+                  "Hunger and malnutrition quietly hold back millions of children. Our Food & Nutrition program serves hot, balanced meals at learning centres and distributes ration kits to families in need.",
+                  "We also teach mothers about nutrition and help them grow vegetables in kitchen gardens, so that healthy food becomes part of daily life."
+                ],
+                "highlights": [
+                  {
+                    "title": "Daily Meals",
+                    "text": "Hot meals for 5,000 children every school day.",
+                    "icon": "utensils"
+                  },
+                  {
+                    "title": "Ration Kits",
+                    "text": "60,000 kits delivered in emergencies.",
+                    "icon": "package"
+                  },
+                  {
+                    "title": "Kitchen Gardens",
+                    "text": "1,400 families growing their own vegetables.",
+                    "icon": "sprout"
+                  },
+                  {
+                    "title": "Nutrition Care",
+                    "text": "Screening and support for malnourished children.",
+                    "icon": "heart"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": 1200000,
+                    "suffix": "+",
+                    "label": "Meals served"
+                  },
+                  {
+                    "value": 60000,
+                    "suffix": "+",
+                    "label": "Ration kits"
+                  },
+                  {
+                    "value": 1400,
+                    "suffix": "",
+                    "label": "Kitchen gardens"
+                  }
+                ],
+                "gallery": [
+                  "/images/food-relief.webp",
+                  "/images/kids-smiles.webp",
+                  "/images/women-circle.webp"
+                ]
+              },
+              {
+                "slug": "skills-livelihood",
+                "title": "Skills & Livelihood",
+                "tagline": "From training to a steady income",
+                "icon": "hammer",
+                "image": "/images/farmers-field.webp",
+                "hero": "/images/computer-class.webp",
+                "short": "Job-oriented training, farmer support and placement help for youth and families seeking stable income.",
+                "paragraphs": [
+                  "A skill that matches market demand is the fastest path to a better life. We offer short, practical courses in computers, tailoring, electrical work, agriculture and more, chosen with local employers.",
+                  "After training, our team supports graduates with placement, apprenticeships and small business toolkits, and stays in touch for the first year."
+                ],
+                "highlights": [
+                  {
+                    "title": "Vocational Courses",
+                    "text": "12 trades taught by certified trainers.",
+                    "icon": "wrench"
+                  },
+                  {
+                    "title": "Placement Support",
+                    "text": "78% of graduates employed within 6 months.",
+                    "icon": "briefcase"
+                  },
+                  {
+                    "title": "Farmer Support",
+                    "text": "Training in modern, low-cost farming.",
+                    "icon": "wheat"
+                  },
+                  {
+                    "title": "Toolkits",
+                    "text": "Starter kits for new entrepreneurs.",
+                    "icon": "package"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": 9800,
+                    "suffix": "+",
+                    "label": "Youth trained"
+                  },
+                  {
+                    "value": 78,
+                    "suffix": "%",
+                    "label": "Placement rate"
+                  },
+                  {
+                    "value": 12,
+                    "suffix": "",
+                    "label": "Trades offered"
+                  }
+                ],
+                "gallery": [
+                  "/images/computer-class.webp",
+                  "/images/farmers-field.webp",
+                  "/images/volunteers-build.webp"
+                ]
+              }
+            ],
+            "sidebarCta": {
+              "title": "Need to know more?",
+              "text": "Talk to our programs team about partnerships, CSR or visiting a project.",
+              "button": "Contact Us"
+            }
+          }
+        }
+      },
+      "ProjectsData": {
+        "variants": {
+          "NGOProjectsData1": {
+            "items": [
+              {
+                "id": 1,
+                "title": "Build a Learning Centre in Rampur",
+                "program": "Education",
+                "location": "Rampur, Alwar",
+                "image": "/images/kids-assembly.webp",
+                "raised": 3900,
+                "goal": 5600,
+                "donors": 214,
+                "daysLeft": 38,
+                "description": "A safe, bright classroom with a library corner for 120 children who currently study under a tree."
+              },
+              {
+                "id": 2,
+                "title": "Mobile Health Clinic for Remote Hamlets",
+                "program": "Healthcare",
+                "location": "Sawai Madhopur",
+                "image": "/images/health-checkup.webp",
+                "raised": 8550,
+                "goal": 11300,
+                "donors": 402,
+                "daysLeft": 22,
+                "description": "A fully equipped van delivering diagnostics, medicines and doctor consultations to 18 hamlets."
+              },
+              {
+                "id": 3,
+                "title": "Start-Up Kits for 200 Women",
+                "program": "Women Empowerment",
+                "location": "Bharatpur",
+                "image": "/images/women-craft.webp",
+                "raised": 2500,
+                "goal": 5000,
+                "donors": 131,
+                "daysLeft": 51,
+                "description": "Sewing machines, raw material and training for women ready to launch their own micro-enterprise."
+              },
+              {
+                "id": 4,
+                "title": "Plant 25,000 Trees This Monsoon",
+                "program": "Green Earth",
+                "location": "Aravalli Region",
+                "image": "/images/garden-visit.webp",
+                "raised": 3000,
+                "goal": 3800,
+                "donors": 289,
+                "daysLeft": 15,
+                "description": "Native saplings, protective guards and a year of care by village tree committees."
+              },
+              {
+                "id": 5,
+                "title": "Hot Meals for 5,000 Children",
+                "program": "Food & Nutrition",
+                "location": "New York, NY",
+                "image": "/images/food-relief.webp",
+                "raised": 6750,
+                "goal": 7500,
+                "donors": 611,
+                "daysLeft": 9,
+                "description": "Balanced hot meals served every school day at our learning centres for a full year."
+              },
+              {
+                "id": 6,
+                "title": "Digital Skills Lab for Youth",
+                "program": "Skills & Livelihood",
+                "location": "Jaipur",
+                "image": "/images/computer-class.webp",
+                "raised": 1900,
+                "goal": 6300,
+                "donors": 88,
+                "daysLeft": 63,
+                "description": "20 computers, high-speed internet and certified trainers for 600 young people every year."
+              }
+            ],
+            "page": {
+              "badge": "Make It Happen",
+              "title": "Pick a cause close to",
+              "highlight": "your heart",
+              "description": "Every project is vetted, locally led and updated regularly. Donate to the one that speaks to you."
+            }
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "NGOTeam1": {
+            "badge": "Our People",
+            "title": "The hearts behind",
+            "highlight": "the mission",
+            "description": "Experienced professionals and passionate volunteers working together for a common purpose.",
+            "sections": [
+              {
+                "title": "Board of Trustees",
+                "members": [
+                  {
+                    "id": "anita-verma",
+                    "name": "Anita Verma",
+                    "role": "Founder & Managing Trustee",
+                    "bio": "A former school teacher, Anita started Hope Foundation in 2012 and has guided its growth ever since.",
+                    "image": null,
+                    "socials": {
+                      "linkedin": "https://linkedin.com/",
+                      "x": "https://x.com/",
+                      "facebook": "https://facebook.com/"
+                    }
+                  },
+                  {
+                    "id": "rajesh-khanna",
+                    "name": "Rajesh Khanna",
+                    "role": "Chairperson",
+                    "bio": "Retired civil servant with 30 years in rural development and public policy.",
+                    "image": null,
+                    "socials": {
+                      "linkedin": "https://linkedin.com/",
+                      "x": "https://x.com/",
+                      "facebook": "https://facebook.com/"
+                    }
+                  },
+                  {
+                    "id": "dr-meera-iyer",
+                    "name": "Dr. Meera Iyer",
+                    "role": "Trustee, Health",
+                    "bio": "Public health specialist who leads our medical advisory board.",
+                    "image": null,
+                    "socials": {
+                      "linkedin": "https://linkedin.com/",
+                      "x": "https://x.com/",
+                      "facebook": "https://facebook.com/"
+                    }
+                  },
+                  {
+                    "id": "sanjay-kapoor",
+                    "name": "Sanjay Kapoor",
+                    "role": "Treasurer",
+                    "bio": "Chartered accountant who oversees financial controls and audits.",
+                    "image": null,
+                    "socials": {
+                      "linkedin": "https://linkedin.com/",
+                      "x": "https://x.com/",
+                      "facebook": "https://facebook.com/"
+                    }
+                  }
+                ]
+              },
+              {
+                "title": "Leadership Team",
+                "members": [
+                  {
+                    "id": "priya-nair",
+                    "name": "Priya Nair",
+                    "role": "Executive Director",
+                    "bio": "Leads strategy and operations across all programs and states.",
+                    "image": null,
+                    "socials": {
+                      "linkedin": "https://linkedin.com/",
+                      "x": "https://x.com/",
+                      "facebook": "https://facebook.com/"
+                    }
+                  },
+                  {
+                    "id": "arjun-singh",
+                    "name": "Arjun Singh",
+                    "role": "Head of Programs",
+                    "bio": "Ensures every project meets quality and outcome targets.",
+                    "image": null,
+                    "socials": {
+                      "linkedin": "https://linkedin.com/",
+                      "x": "https://x.com/",
+                      "facebook": "https://facebook.com/"
+                    }
+                  },
+                  {
+                    "id": "neha-gupta",
+                    "name": "Neha Gupta",
+                    "role": "Director, Fundraising",
+                    "bio": "Builds long-term relationships with donors and corporate partners.",
+                    "image": null,
+                    "socials": {
+                      "linkedin": "https://linkedin.com/",
+                      "x": "https://x.com/",
+                      "facebook": "https://facebook.com/"
+                    }
+                  },
+                  {
+                    "id": "imran-ali",
+                    "name": "Imran Ali",
+                    "role": "Head of Volunteers",
+                    "bio": "Recruits, trains and supports our 2,400-strong volunteer network.",
+                    "image": null,
+                    "socials": {
+                      "linkedin": "https://linkedin.com/",
+                      "x": "https://x.com/",
+                      "facebook": "https://facebook.com/"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "BlogData": {
+        "variants": {
+          "NGOBlogData1": {
+            "categories": [
+              "All",
+              "Education",
+              "Health",
+              "Women",
+              "Environment",
+              "Stories"
+            ],
+            "items": [
+              {
+                "slug": "why-evening-classes-keep-children-in-school",
+                "title": "Why evening classes keep children in school",
+                "category": "Education",
+                "date": "2026-01-10",
+                "displayDate": "10 Jan 2026",
+                "author": "Priya Nair",
+                "readTime": "5 min read",
+                "image": "/images/kids-learning.webp",
+                "excerpt": "For first-generation learners, a quiet hour of guided study can be the difference between dropping out and graduating.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "In many of the villages we work in, children return from school to a full day of household chores. Homework rarely happens, and parents who never attended school cannot help."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "A safe place to learn"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Our evening learning centres give children two hours of guided study, a nutritious snack and a friendly teacher. Attendance in these centres is above 90%, and dropout among enrolled children has fallen to just 4%."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "When children have a place to belong, they stay. When they stay, they succeed."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "What we have learned"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Small groups, local teachers and consistent timings matter far more than fancy infrastructure. A mat, a lamp and a caring adult go a long way."
+                  }
+                ]
+              },
+              {
+                "slug": "what-happens-at-a-free-health-camp",
+                "title": "What really happens at a free health camp",
+                "category": "Health",
+                "date": "2026-01-24",
+                "displayDate": "24 Jan 2026",
+                "author": "Dr. Meera Iyer",
+                "readTime": "4 min read",
+                "image": "/images/health-checkup.webp",
+                "excerpt": "A behind-the-scenes look at how a single-day camp screens over a thousand people.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "Weeks before a camp, volunteers walk through the village to share dates, answer questions and register families. On the day, over 40 people work to keep things moving."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "From registration to referral"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Patients are triaged, see the right specialist, get free medicines and, where required, a referral slip and follow-up call. Our health workers visit again within two weeks."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "A camp is only successful if the patient is better a month later, not just seen today."
+                  }
+                ]
+              },
+              {
+                "slug": "how-self-help-groups-change-village-economies",
+                "title": "How self-help groups change village economies",
+                "category": "Women",
+                "date": "2026-02-05",
+                "displayDate": "5 Feb 2026",
+                "author": "Neha Gupta",
+                "readTime": "6 min read",
+                "image": "/images/women-circle.webp",
+                "excerpt": "Small weekly savings, shared responsibility and a bit of training can transform entire communities.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "A self-help group is simply 10-15 women who save a small amount every week and lend to one another. The magic is in the discipline, trust and shared learning."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Beyond savings"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Once a group matures, members start small enterprises together: tailoring, dairy, pickles and handicrafts. Our team supports them with skills, quality checks and market access."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "The first time I signed my name on a bank form, I felt taller."
+                  }
+                ]
+              },
+              {
+                "slug": "10000-saplings-in-one-monsoon",
+                "title": "10,000 saplings in one monsoon",
+                "category": "Environment",
+                "date": "2026-02-18",
+                "displayDate": "18 Feb 2026",
+                "author": "Arjun Singh",
+                "readTime": "4 min read",
+                "image": "/images/volunteers-cleanup.webp",
+                "excerpt": "How volunteers, schools and panchayats worked together to green a degraded hillside.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "Last monsoon, over 1,000 volunteers planted native saplings across 40 acres of degraded land. But planting is the easy part: survival is what counts."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Adopt a sapling"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Every sapling was adopted by a family or school, who water, protect and track it. Eight months on, survival stands at 87%."
+                  }
+                ]
+              },
+              {
+                "slug": "meet-sunita-the-entrepreneur-from-rampur",
+                "title": "Meet Sunita, the entrepreneur from Rampur",
+                "category": "Stories",
+                "date": "2026-03-02",
+                "displayDate": "2 Mar 2026",
+                "author": "Imran Ali",
+                "readTime": "5 min read",
+                "image": "/images/women-craft.webp",
+                "excerpt": "From a one-room home to a tailoring unit that employs four women: Sunita's story.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "Sunita never imagined that a weekly group meeting would change her life. Today, her sewing unit supplies uniforms to three villages."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "The first order"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Her first order was for 20 school uniforms. She stitched through the night, delivered them on time and the school came back with a bigger order."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Now people ask me for advice. That feels better than the income."
+                  }
+                ]
+              },
+              {
+                "slug": "five-ways-to-support-an-ngo-beyond-donating",
+                "title": "Five ways to support an NGO beyond donating",
+                "category": "Stories",
+                "date": "2026-03-15",
+                "displayDate": "15 Mar 2026",
+                "author": "Imran Ali",
+                "readTime": "3 min read",
+                "image": "/images/volunteers-teamwork.webp",
+                "excerpt": "Money matters, but so do time, skills, voice and networks. Here is how you can help.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "If you cannot donate right now, you can still help in powerful ways."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Five simple ideas"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Volunteer a few hours, share our stories online, introduce us to your employer's CSR team, host a small fundraiser, or simply spread the word among friends and family."
+                  }
+                ]
+              },
+              {
+                "slug": "library-corners-that-grew-a-reading-habit",
+                "title": "Library corners that grew a reading habit",
+                "category": "Education",
+                "date": "2025-12-18",
+                "displayDate": "18 Dec 2025",
+                "author": "Priya Nair",
+                "readTime": "4 min read",
+                "image": "/images/girls-reading.webp",
+                "excerpt": "A single shelf of picture books changed how forty children in one village spend their afternoons.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "Reading rarely starts with a library. It starts with one book a child is allowed to take home and finish."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Start small, keep it close"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "We set up reading corners inside existing community halls, stocked with 60 books each. Volunteers read aloud twice a week and children borrow with a simple card system."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "A book on the shelf is a door that is already open."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "After six months, borrowing has tripled and teachers report stronger reading scores in every grade we track."
+                  }
+                ]
+              },
+              {
+                "slug": "first-generation-graduates-and-what-they-need",
+                "title": "First-generation graduates and what they need",
+                "category": "Education",
+                "date": "2025-11-20",
+                "displayDate": "20 Nov 2025",
+                "author": "Arjun Singh",
+                "readTime": "5 min read",
+                "image": "/images/science-lab.webp",
+                "excerpt": "Getting a place in college is only the start. Here is the support that keeps students enrolled.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "Every year a few students from our centres win places in college. Many of them nearly leave in the first term."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Money, mentors and a map"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Fees are only part of the gap. Students also need a laptop, a mentor who has walked the same path and someone to explain how the system works."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "The first year is the hardest. After that, they carry others."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Our scholarship now includes mentoring calls twice a month, and 91% of recipients complete their first year."
+                  }
+                ]
+              },
+              {
+                "slug": "how-a-mobile-clinic-reaches-the-last-hamlet",
+                "title": "How a mobile clinic reaches the last hamlet",
+                "category": "Health",
+                "date": "2025-12-05",
+                "displayDate": "5 Dec 2025",
+                "author": "Dr. Meera Iyer",
+                "readTime": "5 min read",
+                "image": "/images/health-checkup.webp",
+                "excerpt": "A van, a doctor and a cold box of medicines: the weekly route that brings care to families without a road.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "Some hamlets are two hours from the nearest clinic. For them, a minor infection can become an emergency."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Planning the route"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Our van follows a fixed weekly schedule so families know when to expect us. Each stop has a registration table, a check-up space and a small pharmacy."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Care that arrives on time is care that gets used."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Last year the clinic recorded 14,000 consultations and referred 600 patients to district hospitals."
+                  }
+                ]
+              },
+              {
+                "slug": "nutrition-in-the-first-1000-days",
+                "title": "Nutrition in the first 1,000 days",
+                "category": "Health",
+                "date": "2025-10-14",
+                "displayDate": "14 Oct 2025",
+                "author": "Dr. Meera Iyer",
+                "readTime": "4 min read",
+                "image": "/images/food-relief.webp",
+                "excerpt": "What a mother eats and how a baby is fed in the first two years shapes a whole life.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "The first 1,000 days, from pregnancy to a child's second birthday, set the foundation for health and learning."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Simple changes at home"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Our health workers visit new mothers monthly, weigh babies and share recipes that use local grains, lentils and greens."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Good food does not have to be expensive. It has to be understood."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Villages in the programme have seen the share of underweight infants fall by a third in three years."
+                  }
+                ]
+              },
+              {
+                "slug": "from-stitching-to-a-small-business",
+                "title": "From stitching to a small business",
+                "category": "Women",
+                "date": "2025-12-12",
+                "displayDate": "12 Dec 2025",
+                "author": "Neha Gupta",
+                "readTime": "5 min read",
+                "image": "/images/women-craft.webp",
+                "excerpt": "Eight women with sewing machines became a registered cooperative. This is how they did it.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "It began with a two-month tailoring course and a borrowed room above a shop."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Skills, then savings"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Members saved a small amount each week, took their first order together and opened a shared bank account."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "We stopped asking permission and started keeping accounts."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Today the cooperative employs twelve women and supplies uniforms to three local schools."
+                  }
+                ]
+              },
+              {
+                "slug": "why-we-train-women-to-train-others",
+                "title": "Why we train women to train others",
+                "category": "Women",
+                "date": "2025-09-30",
+                "displayDate": "30 Sep 2025",
+                "author": "Neha Gupta",
+                "readTime": "4 min read",
+                "image": "/images/hero-women-festival.webp",
+                "excerpt": "Every woman who completes our training agrees to teach one more. The result is a growing network.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "Training works best when it comes from someone you know and trust."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "A ladder, not a lecture"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Our graduates become peer trainers, paid a small stipend for each cohort they run."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "When a neighbour teaches you, you believe it is possible."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "The model has grown from 40 trainers to over 300 in four years without a large increase in cost."
+                  }
+                ]
+              },
+              {
+                "slug": "a-village-that-turned-waste-into-a-garden",
+                "title": "A village that turned waste into a garden",
+                "category": "Environment",
+                "date": "2025-11-08",
+                "displayDate": "8 Nov 2025",
+                "author": "Imran Ali",
+                "readTime": "4 min read",
+                "image": "/images/garden-visit.webp",
+                "excerpt": "Composting pits, a shared water tank and one stubborn volunteer turned a dump into a vegetable garden.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "The empty plot behind the school had been a dumping ground for years."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Clean, compost, plant"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Volunteers cleared the plot, dug composting pits and planted beds with the help of students."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Children now care for the garden the way they care for their own homes."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "The garden supplies vegetables for the school meal and teaches students where food comes from."
+                  }
+                ]
+              },
+              {
+                "slug": "saving-water-in-a-dry-season",
+                "title": "Saving water in a dry season",
+                "category": "Environment",
+                "date": "2025-08-22",
+                "displayDate": "22 Aug 2025",
+                "author": "Imran Ali",
+                "readTime": "5 min read",
+                "image": "/images/farmers-field.webp",
+                "excerpt": "Farm ponds and drip lines let farmers grow a second crop even when the rains are late.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "When the monsoon is late, a family's whole year can be at risk."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "Catch it, store it, use it wisely"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Farm ponds collect runoff while drip irrigation cuts water use by half."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "A pond is a bank account for water."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Farmers in the programme report a second harvest and a steadier income."
+                  }
+                ]
+              },
+              {
+                "slug": "what-volunteering-taught-me-in-one-month",
+                "title": "What volunteering taught me in one month",
+                "category": "Stories",
+                "date": "2025-10-02",
+                "displayDate": "2 Oct 2025",
+                "author": "Priya Nair",
+                "readTime": "4 min read",
+                "image": "/images/volunteers-teamwork.webp",
+                "excerpt": "A first-time volunteer shares what she expected, what surprised her and why she stayed.",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "text": "I signed up for a weekend and ended up staying a month."
+                  },
+                  {
+                    "type": "heading",
+                    "text": "The small things matter"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Washing dishes after a food drive, teaching a child to read a clock, listening to a grandmother's story: none of it felt small by the end."
+                  },
+                  {
+                    "type": "quote",
+                    "text": "I came to help, and I left having been helped."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "If you have been thinking about volunteering, start with one shift. It might become more."
+                  }
+                ]
+              }
+            ],
+            "page": {
+              "badge": "Our Blog",
+              "title": "Stories, ideas and",
+              "highlight": "field notes",
+              "description": "Fresh perspectives from the people closest to the work."
+            }
+          }
+        }
+      },
+      "CareersPage": {
+        "variants": {
+          "NGOCareers1": {
+            "intro": {
+              "badge": "Careers",
+              "title": "Do work that",
+              "highlight": "matters",
+              "text": "Join a collaborative team that values curiosity, accountability and kindness. We offer meaningful work, learning and growth."
+            },
+            "perks": [
+              {
+                "icon": "heart",
+                "title": "Purpose-driven work",
+                "text": "See your impact on real lives every day."
+              },
+              {
+                "icon": "book",
+                "title": "Learning budget",
+                "text": "Annual learning allowance and mentoring."
+              },
+              {
+                "icon": "shield",
+                "title": "Health cover",
+                "text": "Medical insurance for you and family."
+              },
+              {
+                "icon": "clock",
+                "title": "Flexible time",
+                "text": "Hybrid options for city-based roles."
+              }
+            ],
+            "jobs": [
+              {
+                "title": "Program Officer - Education",
+                "location": "Alwar, Rajasthan",
+                "type": "Full-time",
+                "experience": "2-4 years"
+              },
+              {
+                "title": "Community Health Coordinator",
+                "location": "Sawai Madhopur",
+                "type": "Full-time",
+                "experience": "3-5 years"
+              },
+              {
+                "title": "Fundraising Executive",
+                "location": "Austin, TX",
+                "type": "Full-time",
+                "experience": "1-3 years"
+              },
+              {
+                "title": "Content & Communications Intern",
+                "location": "Remote",
+                "type": "Internship",
+                "experience": "Fresher"
+              }
+            ],
+            "apply": {
+              "text": "Send your CV and a short note to info@xyz.com",
+              "button": "Apply by email",
+              "email": "info@xyz.com"
+            }
+          }
+        }
+      },
+      "ContactPage": {
+        "variants": {
+          "NGOContact1": {
+            "badge": "Get In Touch",
+            "title": "Let's start a",
+            "highlight": "conversation",
+            "description": "Questions, ideas or want to visit a project? Write to us and we will respond within one working day.",
+            "boxes": [
+              {
+                "icon": "map",
+                "title": "Visit Us",
+                "value": "123 Main Street, Suite 400, Austin, TX 78701, USA"
+              },
+              {
+                "icon": "phone",
+                "title": "Call Us",
+                "value": "+1 00000 00000",
+                "href": "tel:+10000000000"
+              },
+              {
+                "icon": "mail",
+                "title": "Email Us",
+                "value": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
+              }
+            ],
+            "image": "/images/kids-assembly.webp",
+            "form": {
+              "title": "Send us a message",
+              "submit": "Send Message",
+              "type": "contact",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "Your name",
+                  "type": "text",
+                  "required": true,
+                  "placeholder": "Full name"
+                },
+                {
+                  "name": "email",
+                  "label": "Email",
+                  "type": "email",
+                  "required": true,
+                  "placeholder": "you@example.com"
+                },
+                {
+                  "name": "phone",
+                  "label": "Phone",
+                  "type": "tel",
+                  "required": false,
+                  "placeholder": "+1"
+                },
+                {
+                  "name": "subject",
+                  "label": "Subject",
+                  "type": "select",
+                  "required": true,
+                  "options": [
+                    "General enquiry",
+                    "Donation help",
+                    "Volunteering",
+                    "CSR / Partnership",
+                    "Media",
+                    "Other"
+                  ]
+                },
+                {
+                  "name": "message",
+                  "label": "Message",
+                  "type": "textarea",
+                  "required": true,
+                  "placeholder": "How can we help?"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "DonatePage": {
+        "variants": {
+          "NGODonate1": {
+            "badge": "Donate",
+            "title": "Your gift can",
+            "highlight": "change a life today",
+            "description": "Choose an amount, pick a cause and give securely. You will receive a tax receipt by email.",
+            "amounts": [
+              {
+                "value": 25,
+                "impact": "Provides school supplies for 2 children"
+              },
+              {
+                "value": 50,
+                "impact": "Feeds a child for a full month"
+              },
+              {
+                "value": 100,
+                "impact": "Funds a health camp for 25 patients"
+              },
+              {
+                "value": 250,
+                "impact": "Starts a women's micro-enterprise"
+              },
+              {
+                "value": 500,
+                "impact": "Sponsors a child for 5 months"
+              }
+            ],
+            "frequencies": [
+              {
+                "id": "once",
+                "label": "One-time"
+              },
+              {
+                "id": "monthly",
+                "label": "Monthly"
+              }
+            ],
+            "causes": [
+              "Where needed most",
+              "Education",
+              "Healthcare",
+              "Women Empowerment",
+              "Green Earth",
+              "Food & Nutrition",
+              "Skills & Livelihood"
+            ],
+            "trust": [
+              {
+                "icon": "shield",
+                "text": "Secure payments"
+              },
+              {
+                "icon": "receipt",
+                "text": "Tax receipt"
+              },
+              {
+                "icon": "eye",
+                "text": "100% transparent"
+              }
+            ],
+            "side": {
+              "image": "/images/food-relief.webp",
+              "title": "Where your money goes",
+              "items": [
+                {
+                  "label": "Programs",
+                  "value": 92
+                },
+                {
+                  "label": "Fundraising",
+                  "value": 5
+                },
+                {
+                  "label": "Administration",
+                  "value": 3
+                }
+              ]
+            },
+            "bank": {
+              "title": "Prefer a bank transfer?",
+              "lines": [
+                "Account name: Hope Foundation",
+                "Bank: Sample National Bank",
+                "Account no.: 0000 0000 0000",
+                "Routing no.: 000000000"
+              ],
+              "note": "Sample details. Replace with your real bank account before launch."
+            },
+            "submit": "Donate"
+          }
+        }
+      },
+      "EventsData": {
+        "variants": {
+          "NGOEventsData1": {
+            "items": [
+              {
+                "slug": "hope-run-for-education",
+                "title": "Hope Run for Education",
+                "date": "2026-02-15",
+                "displayDate": "15 Feb 2026",
+                "location": "Zilker Park, Austin, TX",
+                "category": "Fundraiser",
+                "image": "/images/volunteers-teamwork.webp",
+                "summary": "A 5K / 10K community run to raise funds for 500 scholarships.",
+                "description": [
+                  "Lace up and run with 3,000 others for a cause that matters. Every registration directly funds a child's school fees for a year.",
+                  "Walk, jog or sprint: individuals, families and corporate teams are all welcome. Finishers receive a medal, a t-shirt and breakfast."
+                ],
+                "agenda": [
+                  "Warm-up and flag-off",
+                  "10K and 5K runs",
+                  "Prizes and finisher medals",
+                  "Community breakfast"
+                ],
+                "price": "$25 onwards"
+              },
+              {
+                "slug": "free-health-camp-alwar",
+                "title": "Free Multi-Speciality Health Camp",
+                "date": "2026-03-08",
+                "displayDate": "8 Mar 2026",
+                "location": "Govt. School Ground, Alwar",
+                "category": "Health",
+                "image": "/images/health-checkup.webp",
+                "summary": "Free checkups, eye screening, dental care and medicines for 1,500 villagers.",
+                "description": [
+                  "Our doctors and volunteers set up a full day camp for villagers who rarely get access to specialists.",
+                  "Services include general medicine, eye, dental, women's health, diabetes and BP screening, with free medicines and referrals."
+                ],
+                "agenda": [
+                  "Registration",
+                  "Consultations begin",
+                  "Health awareness session",
+                  "Camp closes"
+                ],
+                "price": "Free"
+              },
+              {
+                "slug": "green-earth-plantation-drive",
+                "title": "Green Earth Plantation Drive",
+                "date": "2026-07-12",
+                "displayDate": "12 Jul 2026",
+                "location": "Aravalli Biodiversity Park",
+                "category": "Environment",
+                "image": "/images/volunteers-cleanup.webp",
+                "summary": "Join 1,000 volunteers to plant 10,000 native saplings this monsoon.",
+                "description": [
+                  "Roll up your sleeves for a morning of planting, learning and community. Saplings, tools and refreshments are provided.",
+                  "Each volunteer adopts a sapling and receives updates on its growth through the year."
+                ],
+                "agenda": [
+                  "Briefing and tools",
+                  "Planting begins",
+                  "Tree pledge ceremony",
+                  "Refreshments"
+                ],
+                "price": "Free"
+              }
+            ],
+            "page": {
+              "badge": "Events",
+              "title": "Be there,",
+              "highlight": "make a difference",
+              "description": "From runs to health camps, our events bring communities together."
+            }
+          }
+        }
+      },
+      "FAQPage": {
+        "variants": {
+          "NGOFAQ1": {
+            "badge": "FAQ",
+            "title": "Questions,",
+            "highlight": "answered",
+            "groups": [
+              {
+                "title": "Donations",
+                "items": [
+                  {
+                    "q": "Is my donation tax-deductible?",
+                    "a": "Yes. Hope Foundation is a 501(c)(3) organization (EIN 00-0000000), so eligible donations are tax-deductible in the United States. A receipt is emailed immediately after your donation."
+                  },
+                  {
+                    "q": "How is my donation used?",
+                    "a": "About 92% goes directly to programs. The remainder covers fundraising and administration. You can view our audited reports on the Reports page."
+                  },
+                  {
+                    "q": "Can I choose where my money goes?",
+                    "a": "Absolutely. You can select a specific program or project when donating, or give to our general fund where needs are greatest."
+                  },
+                  {
+                    "q": "Can I cancel a monthly donation?",
+                    "a": "Yes, at any time. Write to us at info@xyz.com and we will stop it right away."
+                  }
+                ]
+              },
+              {
+                "title": "Volunteering",
+                "items": [
+                  {
+                    "q": "Do I need experience to volunteer?",
+                    "a": "No. We provide orientation and training. Enthusiasm and reliability matter most."
+                  },
+                  {
+                    "q": "Can I volunteer remotely?",
+                    "a": "Yes. Online tutoring, design, content and research roles can be done from anywhere."
+                  },
+                  {
+                    "q": "Will I get a certificate?",
+                    "a": "Yes, volunteers who complete a minimum number of hours receive a certificate and recommendation letter."
+                  }
+                ]
+              },
+              {
+                "title": "About Us",
+                "items": [
+                  {
+                    "q": "Where do you work?",
+                    "a": "We are headquartered in Austin, Texas, and run programs across 120+ villages in India, with community partners in the United States."
+                  },
+                  {
+                    "q": "Can I visit a project?",
+                    "a": "Yes. Donors and volunteers are welcome to visit by prior appointment. Contact our team to arrange one."
+                  }
+                ]
+              }
+            ],
+            "cta": {
+              "title": "Still have a question?",
+              "text": "Our team usually replies within one working day.",
+              "button": "Contact us",
+              "link": "/contact"
+            }
+          }
+        }
+      },
+      "GalleryData": {
+        "variants": {
+          "NGOGallery1": {
+            "categories": [
+              "All",
+              "Education",
+              "Healthcare",
+              "Women",
+              "Environment",
+              "Community"
+            ],
+            "items": [
+              {
+                "src": "/images/school-children.webp",
+                "alt": "School children standing together",
+                "category": "Education",
+                "size": "normal"
+              },
+              {
+                "src": "/images/kids-learning.webp",
+                "alt": "Children drawing at colourful tables",
+                "category": "Education",
+                "size": "normal"
+              },
+              {
+                "src": "/images/girls-reading.webp",
+                "alt": "Girls reading in a school library",
+                "category": "Education",
+                "size": "normal"
+              },
+              {
+                "src": "/images/science-lab.webp",
+                "alt": "Students in a science laboratory",
+                "category": "Education",
+                "size": "normal"
+              },
+              {
+                "src": "/images/computer-class.webp",
+                "alt": "Students in a computer class",
+                "category": "Education",
+                "size": "normal"
+              },
+              {
+                "src": "/images/health-checkup.webp",
+                "alt": "Doctor checking an elderly patient at a health camp",
+                "category": "Healthcare",
+                "size": "normal"
+              },
+              {
+                "src": "/images/food-relief.webp",
+                "alt": "Volunteers preparing food relief packets",
+                "category": "Healthcare",
+                "size": "normal"
+              },
+              {
+                "src": "/images/kids-smiles.webp",
+                "alt": "Children at a nutrition programme",
+                "category": "Healthcare",
+                "size": "normal"
+              },
+              {
+                "src": "/images/women-craft.webp",
+                "alt": "Women working on textile craft",
+                "category": "Women",
+                "size": "normal"
+              },
+              {
+                "src": "/images/women-circle.webp",
+                "alt": "Women gathered in a community meeting",
+                "category": "Women",
+                "size": "normal"
+              },
+              {
+                "src": "/images/hero-women-festival.webp",
+                "alt": "Women celebrating in traditional dress",
+                "category": "Women",
+                "size": "normal"
+              },
+              {
+                "src": "/images/women-steps.webp",
+                "alt": "Women gathered on village steps",
+                "category": "Women",
+                "size": "normal"
+              },
+              {
+                "src": "/images/volunteers-cleanup.webp",
+                "alt": "Volunteers cleaning up an outdoor space",
+                "category": "Environment",
+                "size": "normal"
+              },
+              {
+                "src": "/images/garden-visit.webp",
+                "alt": "Volunteers visiting a community garden",
+                "category": "Environment",
+                "size": "normal"
+              },
+              {
+                "src": "/images/hero-green-fields.webp",
+                "alt": "Women farmers in a green field",
+                "category": "Environment",
+                "size": "normal"
+              },
+              {
+                "src": "/images/farmers-field.webp",
+                "alt": "Farmers working in a field",
+                "category": "Environment",
+                "size": "normal"
+              },
+              {
+                "src": "/images/community-meeting.webp",
+                "alt": "Community members at a village awareness meeting",
+                "category": "Community",
+                "size": "normal"
+              },
+              {
+                "src": "/images/village-study.webp",
+                "alt": "Children studying outdoors in a village",
+                "category": "Community",
+                "size": "normal"
+              },
+              {
+                "src": "/images/kids-assembly.webp",
+                "alt": "Children listening attentively in class",
+                "category": "Community",
+                "size": "normal"
+              },
+              {
+                "src": "/images/volunteers-teamwork.webp",
+                "alt": "Volunteers working together",
+                "category": "Community",
+                "size": "normal"
+              },
+              {
+                "src": "/images/volunteers-build.webp",
+                "alt": "Volunteers building a community space",
+                "category": "Community",
+                "size": "normal"
+              }
+            ]
+          }
+        }
+      },
+      "ImpactPage": {
+        "variants": {
+          "NGOImpact1": {
+            "badge": "Impact",
+            "title": "Numbers that tell",
+            "highlight": "a human story",
+            "intro": "We track every program against clear outcomes. Here is what your support achieved in the last financial year.",
+            "stats": [
+              {
+                "value": 12400,
+                "suffix": "+",
+                "label": "Children in education",
+                "icon": "graduation"
+              },
+              {
+                "value": 86000,
+                "suffix": "+",
+                "label": "Patients treated",
+                "icon": "heart"
+              },
+              {
+                "value": 3200,
+                "suffix": "+",
+                "label": "Women entrepreneurs",
+                "icon": "users"
+              },
+              {
+                "value": 1200000,
+                "suffix": "+",
+                "label": "Meals served",
+                "icon": "wheat"
+              },
+              {
+                "value": 120000,
+                "suffix": "+",
+                "label": "Trees planted",
+                "icon": "tree"
+              },
+              {
+                "value": 9800,
+                "suffix": "+",
+                "label": "Youth skilled",
+                "icon": "briefcase"
+              }
+            ],
+            "bars": {
+              "title": "Where every $100 goes",
+              "items": [
+                {
+                  "label": "Programs",
+                  "value": 92
+                },
+                {
+                  "label": "Fundraising",
+                  "value": 5
+                },
+                {
+                  "label": "Administration",
+                  "value": 3
+                }
+              ]
+            },
+            "sdg": {
+              "title": "Aligned with the UN Sustainable Development Goals",
+              "items": [
+                "No Poverty",
+                "Zero Hunger",
+                "Good Health",
+                "Quality Education",
+                "Gender Equality",
+                "Climate Action"
+              ]
+            },
+            "image": "/images/school-children.webp"
+          }
+        }
+      },
+      "LegalPages": {
+        "variants": {
+          "NGOLegal1": {
+            "updated": "1 January 2026",
+            "privacy": {
+              "sections": [
+                {
+                  "title": "Information we collect",
+                  "text": "We collect information you provide when donating, volunteering, subscribing or contacting us: name, email, phone number, address and payment confirmation details. We do not store card or banking credentials."
+                },
+                {
+                  "title": "How we use information",
+                  "text": "To process donations and issue receipts, communicate about our work, coordinate volunteers, comply with legal and tax requirements and improve our website."
+                },
+                {
+                  "title": "Sharing",
+                  "text": "We never sell your data. We share limited information only with payment processors, auditors and authorities where legally required."
+                },
+                {
+                  "title": "Your rights",
+                  "text": "You may request access, correction or deletion of your personal data, or opt out of communications, by writing to info@xyz.com."
+                },
+                {
+                  "title": "Cookies",
+                  "text": "We use essential and analytics cookies to keep the site working and understand how it is used. You can control cookies in your browser settings."
+                },
+                {
+                  "title": "Contact",
+                  "text": "Questions about this policy can be sent to info@xyz.com."
+                }
+              ]
+            },
+            "terms": {
+              "sections": [
+                {
+                  "title": "Use of this website",
+                  "text": "By using this website you agree to these terms. Content is provided for information about Hope Foundation and may be updated without notice."
+                },
+                {
+                  "title": "Donations",
+                  "text": "Donations are voluntary and, except where required by law, non-refundable. Funds are used for the purposes stated, or where most needed if no purpose is selected."
+                },
+                {
+                  "title": "Intellectual property",
+                  "text": "All text, logos and graphics are owned by Hope Foundation or used under licence. Please request permission before reuse."
+                },
+                {
+                  "title": "Third-party links",
+                  "text": "Our site may link to external websites. We are not responsible for their content or privacy practices."
+                },
+                {
+                  "title": "Limitation of liability",
+                  "text": "We make reasonable efforts to keep information accurate but provide the site without warranties of any kind."
+                },
+                {
+                  "title": "Governing law",
+                  "text": "These terms are governed by the laws of the State of Texas and subject to the courts of Travis County, Texas."
+                }
+              ]
+            },
+            "credits": {
+              "title": "Photo credits",
+              "text": "Photographs are sourced from Wikimedia Commons under open licences (CC BY, CC BY-SA, CC0 or public domain). Authors and licences are listed in the Photo credits section of the Gallery page."
+            }
+          }
+        }
+      },
+      "MediaPage": {
+        "variants": {
+          "NGOMedia1": {
+            "badge": "Press & Media",
+            "title": "News from",
+            "highlight": "Hope Foundation",
+            "releases": [
+              {
+                "date": "12 Jan 2026",
+                "title": "Hope Foundation crosses 12,000 children in school",
+                "text": "The milestone was reached with the launch of three new digital learning labs in Rajasthan."
+              },
+              {
+                "date": "03 Nov 2025",
+                "title": "Mobile health clinic launched for remote hamlets",
+                "text": "A fully equipped van will deliver diagnostics and doctor consultations across 18 hamlets."
+              },
+              {
+                "date": "21 Aug 2025",
+                "title": "Annual Green Earth drive plants 10,000 saplings",
+                "text": "More than 1,000 volunteers took part in the monsoon plantation across the Aravalli region."
+              },
+              {
+                "date": "14 Mar 2025",
+                "title": "Shakti self-help groups mobilise $300,000 in savings",
+                "text": "320 women's groups now save regularly and 3,200 women run their own enterprises."
+              }
+            ],
+            "kit": {
+              "title": "Media kit",
+              "text": "Request our logo, brand colours, fact sheet and approved photographs for editorial use.",
+              "button": "Request media kit"
+            },
+            "contact": {
+              "title": "Media enquiries",
+              "name": "Communications Team",
+              "email": "info@xyz.com",
+              "phone": "+1 00000 00000"
+            }
+          }
+        }
+      },
+      "PartnersPage": {
+        "variants": {
+          "NGOPartnersPage1": {
+            "intro": {
+              "badge": "Partner With Us",
+              "title": "Build impact",
+              "highlight": "together",
+              "text": "Corporates, foundations and institutions partner with us through CSR funding, employee engagement, in-kind support and co-created programs.",
+              "image": "/images/volunteers-build.webp"
+            },
+            "ways": [
+              {
+                "icon": "building",
+                "title": "CSR Partnership",
+                "text": "Programs aligned to the UN Sustainable Development Goals with measurable outcomes and quarterly reporting."
+              },
+              {
+                "icon": "users",
+                "title": "Employee Volunteering",
+                "text": "Team days, skill-based volunteering and payroll giving programs."
+              },
+              {
+                "icon": "gift",
+                "title": "In-Kind Support",
+                "text": "Books, devices, medicines, food and logistics support."
+              },
+              {
+                "icon": "handshake",
+                "title": "Knowledge Partnership",
+                "text": "Research, technology and expertise to strengthen our programs."
+              }
+            ],
+            "cta": {
+              "title": "Let's talk partnerships",
+              "text": "Write to info@xyz.com or send us a message.",
+              "button": "Get in touch",
+              "link": "/contact"
+            }
+          }
+        }
+      },
+      "ReportsPage": {
+        "variants": {
+          "NGOReports1": {
+            "badge": "Transparency",
+            "title": "Open books,",
+            "highlight": "open hearts",
+            "intro": "We publish audited financials and impact reports every year. Download them, question them, hold us accountable.",
+            "reports": [
+              {
+                "year": "2023-24",
+                "title": "Annual Impact Report",
+                "size": "4.2 MB",
+                "type": "PDF"
+              },
+              {
+                "year": "2023-24",
+                "title": "Form 990 & Audited Financials",
+                "size": "2.1 MB",
+                "type": "PDF"
+              },
+              {
+                "year": "2022-23",
+                "title": "Annual Impact Report",
+                "size": "3.8 MB",
+                "type": "PDF"
+              },
+              {
+                "year": "2022-23",
+                "title": "Form 990 & Audited Financials",
+                "size": "1.9 MB",
+                "type": "PDF"
+              },
+              {
+                "year": "2021-22",
+                "title": "Annual Impact Report",
+                "size": "3.5 MB",
+                "type": "PDF"
+              },
+              {
+                "year": "2021-22",
+                "title": "Form 990 & Audited Financials",
+                "size": "1.8 MB",
+                "type": "PDF"
+              }
+            ],
+            "funds": {
+              "title": "Source of funds (2023-24)",
+              "items": [
+                {
+                  "label": "Individual donors",
+                  "value": 46
+                },
+                {
+                  "label": "Corporate CSR",
+                  "value": 34
+                },
+                {
+                  "label": "Grants & foundations",
+                  "value": 15
+                },
+                {
+                  "label": "Other",
+                  "value": 5
+                }
+              ]
+            },
+            "governance": [
+              "Independent board with 7 trustees",
+              "Quarterly financial review and annual audit",
+              "Conflict-of-interest and whistle-blower policies",
+              "Child safeguarding and anti-fraud policy"
+            ]
+          }
+        }
+      },
+      "SEO": {
+        "variants": {
+          "NGOSeo1": {
+            "home": {
+              "title": "Hope Foundation | NGO for Education, Healthcare & Women Empowerment",
+              "description": "Donate, volunteer or fundraise with Hope Foundation. We empower children, women and families through education, healthcare, nutrition and livelihoods across 120+ villages."
+            },
+            "about": {
+              "title": "About Us",
+              "description": "Learn about Hope Foundation's mission, values, accreditation and the team empowering lives since 2012."
+            },
+            "ourStory": {
+              "title": "Our Story",
+              "description": "The journey of Hope Foundation from a single classroom in 2012 to 120+ villages today."
+            },
+            "missionVision": {
+              "title": "Mission & Vision",
+              "description": "Our mission to empower families with education, health and livelihood, and our 2030 goals."
+            },
+            "team": {
+              "title": "Our Team",
+              "description": "Meet the trustees, leaders and volunteers driving Hope Foundation's work."
+            },
+            "partners": {
+              "title": "Partners & CSR",
+              "description": "Partner with Hope Foundation through CSR funding, employee volunteering and in-kind support."
+            },
+            "careers": {
+              "title": "Careers",
+              "description": "Join Hope Foundation. Explore open roles in programs, fundraising and communications."
+            },
+            "programs": {
+              "title": "Our Programs",
+              "description": "Explore six programs: education, healthcare, women empowerment, green earth, nutrition and skills."
+            },
+            "projects": {
+              "title": "Projects to Fund",
+              "description": "Support a specific project, from learning centres to mobile health clinics, and track its progress."
+            },
+            "impact": {
+              "title": "Our Impact",
+              "description": "Audited impact numbers: children educated, patients treated, women empowered, meals served and trees planted."
+            },
+            "successStories": {
+              "title": "Success Stories",
+              "description": "Real stories of people whose lives changed through Hope Foundation programs."
+            },
+            "reports": {
+              "title": "Annual Reports & Transparency",
+              "description": "Download audited financials and annual impact reports from Hope Foundation."
+            },
+            "volunteer": {
+              "title": "Volunteer With Us",
+              "description": "Apply to volunteer as a teacher, health helper, green warrior, mentor or campus ambassador."
+            },
+            "sponsor": {
+              "title": "Sponsor a Child",
+              "description": "Sponsor a child's education, nutrition and health from $30 a month."
+            },
+            "events": {
+              "title": "Events",
+              "description": "Upcoming runs, health camps, plantation drives and galas by Hope Foundation."
+            },
+            "gallery": {
+              "title": "Photo Gallery",
+              "description": "Photographs from our classrooms, health camps, women's groups and plantation drives."
+            },
+            "blog": {
+              "title": "Blog",
+              "description": "Stories, updates and ideas from the field teams of Hope Foundation."
+            },
+            "media": {
+              "title": "Press & Media",
+              "description": "Press releases, media contacts and brand kit for Hope Foundation."
+            },
+            "faq": {
+              "title": "FAQ",
+              "description": "Answers on donating, tax benefits, volunteering and visiting our projects."
+            },
+            "contact": {
+              "title": "Contact Us",
+              "description": "Reach Hope Foundation for donations, volunteering, partnerships or media enquiries."
+            },
+            "donate": {
+              "title": "Donate Online",
+              "description": "Donate securely to Hope Foundation and receive an Tax receipt. Every dollar counts."
+            },
+            "thankYou": {
+              "title": "Thank You",
+              "description": "Thank you for supporting Hope Foundation."
+            },
+            "privacy": {
+              "title": "Privacy Policy",
+              "description": "How Hope Foundation collects, uses and protects your personal information."
+            },
+            "terms": {
+              "title": "Terms & Conditions",
+              "description": "Terms of use for the Hope Foundation website and donations."
+            }
+          }
+        }
+      },
+      "SponsorPage": {
+        "variants": {
+          "NGOSponsor1": {
+            "intro": {
+              "badge": "Sponsor a Child",
+              "title": "One child. One sponsor.",
+              "highlight": "A whole future.",
+              "text": "Your monthly sponsorship covers a child's education, nutritious meals and health checkups, and you receive regular updates on their progress.",
+              "image": "/images/kids-smiles.webp"
+            },
+            "plans": [
+              {
+                "id": "learn",
+                "name": "Learn",
+                "amount": 30,
+                "period": "month",
+                "featured": false,
+                "features": [
+                  "School fees, books and uniform",
+                  "Learning-centre support",
+                  "Quarterly progress update"
+                ]
+              },
+              {
+                "id": "grow",
+                "name": "Grow",
+                "amount": 60,
+                "period": "month",
+                "featured": true,
+                "features": [
+                  "Everything in Learn",
+                  "Daily hot nutritious meal",
+                  "Health checkups and medicines",
+                  "Annual photo & letter from your child"
+                ]
+              },
+              {
+                "id": "thrive",
+                "name": "Thrive",
+                "amount": 100,
+                "period": "month",
+                "featured": false,
+                "features": [
+                  "Everything in Grow",
+                  "Digital skills and mentoring",
+                  "Family livelihood support",
+                  "Invitation to visit your child's centre"
+                ]
+              }
+            ],
+            "steps": [
+              {
+                "icon": "hands",
+                "title": "Choose a plan",
+                "text": "Pick the monthly amount that suits you."
+              },
+              {
+                "icon": "user",
+                "title": "Meet your child",
+                "text": "We share your sponsored child's profile and story."
+              },
+              {
+                "icon": "mail",
+                "title": "Get updates",
+                "text": "Receive progress reports, photos and letters."
+              },
+              {
+                "icon": "smile",
+                "title": "Watch them grow",
+                "text": "See the difference your support makes year after year."
+              }
+            ],
+            "cta": "Sponsor now"
+          }
+        }
+      },
+      "SuccessStories": {
+        "variants": {
+          "NGOSuccessStories1": {
+            "items": [
+              {
+                "id": "sunita-tailoring-unit",
+                "name": "Sunita Devi",
+                "place": "Rampur, Rajasthan",
+                "program": "Women Empowerment",
+                "image": "/images/women-craft.webp",
+                "title": "From daily wage to running her own tailoring unit",
+                "text": "Sunita joined a Shakti self-help group in 2018, learned tailoring and took a $250 loan for two machines. Today her unit supplies school uniforms to three villages and employs four other women.",
+                "result": "Monthly income grew from $40 to $320"
+              },
+              {
+                "id": "rahul-first-in-family",
+                "name": "Rahul Meena",
+                "place": "Alwar, Rajasthan",
+                "program": "Education",
+                "image": "/images/kids-assembly.webp",
+                "title": "First in his family to finish school",
+                "text": "Rahul's parents are farm labourers. Evening classes, a scholarship and library access helped him score 88% in Class 10. He now dreams of becoming an engineer.",
+                "result": "88% in Class 10 board exams"
+              },
+              {
+                "id": "kamla-eye-surgery",
+                "name": "Kamla Bai",
+                "place": "Sawai Madhopur",
+                "program": "Healthcare",
+                "image": "/images/health-checkup.webp",
+                "title": "Seeing her grandchildren again",
+                "text": "After years of failing vision, Kamla Bai was screened at our eye camp and received free cataract surgery. She is now back to cooking and caring for her family on her own.",
+                "result": "Sight restored through free surgery"
+              },
+              {
+                "id": "village-eco-club",
+                "name": "Greenfield Village",
+                "place": "Aravalli Region",
+                "program": "Green Earth",
+                "image": "/images/volunteers-cleanup.webp",
+                "title": "A village that planted its own forest",
+                "text": "Inspired by a school eco-club, residents planted 4,000 trees, revived a pond and now earn from a village nursery that supplies saplings to neighbouring panchayats.",
+                "result": "4,000 trees and a revived water source"
+              }
+            ],
+            "quote": {
+              "text": "Hope Foundation did not give us charity. They gave us tools and trust.",
+              "author": "Sunita Devi, Rampur"
+            }
+          }
+        }
+      },
+      "ThankYou": {
+        "variants": {
+          "NGOThankYou1": {
+            "titleStart": "Thank",
+            "titleHighlight": "you!",
+            "messages": {
+              "donate": "Your generosity will turn into meals, classrooms and care. A receipt will arrive in your inbox shortly.",
+              "volunteer": "Thank you for stepping up. Our volunteer team will contact you within 3 working days.",
+              "contact": "We have received your message and will reply within one working day.",
+              "newsletter": "You are subscribed. Expect a warm letter from us once a month.",
+              "default": "We have received your submission. Our team will be in touch shortly."
+            },
+            "buttons": [
+              {
+                "text": "Back to Home",
+                "link": "/"
+              },
+              {
+                "text": "Read Success Stories",
+                "link": "/success-stories"
+              }
+            ]
+          }
+        }
+      },
+      "VolunteerPage": {
+        "variants": {
+          "NGOVolunteer1": {
+            "intro": {
+              "badge": "Volunteer",
+              "title": "Give your time,",
+              "highlight": "change a life",
+              "text": "Whether you have two hours a week or two months to spare, there is a place for you. Teach, heal, plant, organise or simply show up: our volunteers are the heartbeat of Hope Foundation.",
+              "image": "/images/volunteers-teamwork.webp"
+            },
+            "roles": [
+              {
+                "icon": "book",
+                "title": "Teaching Volunteer",
+                "text": "Help children with reading, maths and English, in person or online.",
+                "commitment": "3 hrs / week"
+              },
+              {
+                "icon": "stethoscope",
+                "title": "Health Camp Volunteer",
+                "text": "Support registration, screening and patient guidance at camps.",
+                "commitment": "1 weekend / month"
+              },
+              {
+                "icon": "tree",
+                "title": "Green Warrior",
+                "text": "Join plantation and clean-up drives in your city.",
+                "commitment": "Flexible"
+              },
+              {
+                "icon": "camera",
+                "title": "Digital & Media",
+                "text": "Photography, writing, design and social media for the cause.",
+                "commitment": "4 hrs / week"
+              },
+              {
+                "icon": "briefcase",
+                "title": "Skills Mentor",
+                "text": "Coach youth and women in career, business and digital skills.",
+                "commitment": "2 hrs / week"
+              },
+              {
+                "icon": "megaphone",
+                "title": "Campus Ambassador",
+                "text": "Lead awareness and fundraising on your campus.",
+                "commitment": "Flexible"
+              }
+            ],
+            "benefits": [
+              "Volunteer certificate and recommendation letter",
+              "Orientation and ongoing training",
+              "Join a community of 2,400+ changemakers",
+              "Field visits to our projects"
+            ],
+            "form": {
+              "title": "Apply to volunteer",
+              "text": "Fill in the short form and our volunteer team will contact you within 3 working days.",
+              "submit": "Submit Application",
+              "type": "volunteer",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "Full name",
+                  "type": "text",
+                  "required": true,
+                  "placeholder": "Your full name"
+                },
+                {
+                  "name": "email",
+                  "label": "Email",
+                  "type": "email",
+                  "required": true,
+                  "placeholder": "you@example.com"
+                },
+                {
+                  "name": "phone",
+                  "label": "Phone",
+                  "type": "tel",
+                  "required": true,
+                  "placeholder": "+1"
+                },
+                {
+                  "name": "city",
+                  "label": "City",
+                  "type": "text",
+                  "required": true,
+                  "placeholder": "Where are you based?"
+                },
+                {
+                  "name": "interest",
+                  "label": "Area of interest",
+                  "type": "select",
+                  "required": true,
+                  "options": [
+                    "Teaching",
+                    "Health camps",
+                    "Green Earth",
+                    "Digital & Media",
+                    "Skills mentoring",
+                    "Campus ambassador"
+                  ]
+                },
+                {
+                  "name": "message",
+                  "label": "Tell us about yourself",
+                  "type": "textarea",
+                  "required": false,
+                  "placeholder": "Skills, availability, why you want to help..."
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
