@@ -11,7 +11,7 @@ import siteDataJson from "./siteData.json";
 export type IconName = string;
 export type Socials = { facebook: string; instagram: string; youtube: string; x: string };
 export type Cta = { text: string; link: string };
-export type NavChild = { name: string; path: string; desc?: string };
+export type NavChild = { name: string; path: string };
 export type NavLink = { name: string; path: string; children?: NavChild[] };
 export type FooterColumn = { title: string; links: { name: string; path: string }[] };
 
@@ -21,7 +21,8 @@ export type SiteInfo = {
   socials: Socials; ogImage: string;
 };
 
-export type HeaderData = { announcement: string; announcementLink: Cta; navLinks: NavLink[]; button: Cta };
+export type TopbarData = { announcement: string; announcementLink: Cta };
+export type NavbarData = { navLinks: NavLink[]; button: Cta };
 export type FooterData = {
   about: string; columns: FooterColumn[];
   legal: { name: string; path: string }[]; copyright: string; taxNote: string;
@@ -77,8 +78,9 @@ export const templateComponents = NGO.templateComponents;
 /* ---------- Typed variant exports ---------- */
 
 export const site = NGO.site as SiteInfo;
-export const headerVariant = sections.SiteChrome.variants.NGOHeader1 as unknown as HeaderData;
-export const footerVariant = sections.SiteChrome.variants.NGOFooter1 as unknown as FooterData;
+export const topbarVariant = sections.Topbar.variants.NGOTopbar1 as unknown as TopbarData;
+export const navbarVariant = sections.Navbar.variants.NGONavbar1 as unknown as NavbarData;
+export const footerVariant = sections.Footer.variants.NGOFooter1 as unknown as FooterData;
 export const heroVariant = sections.Hero.variants.NGOHomeHero1 as unknown as HeroData;
 export const statsVariant = sections.Stats.variants.NGOStats1 as { items: StatItem[] };
 export const aboutVariant = sections.About.variants.NGOAbout1;
@@ -143,7 +145,7 @@ export const emailHref = `mailto:${site.email}`;
 
 export const siteData = {
   site, fonts, fontVars, googleFontsHref, sections, templateComponents,
-  header: headerVariant, footer: footerVariant, hero: heroVariant, stats: statsVariant, about: aboutVariant,
+  topbar: topbarVariant, navbar: navbarVariant, footer: footerVariant, hero: heroVariant, stats: statsVariant, about: aboutVariant,
   programs, projects: projectsVariant.items, team: teamVariant, events: eventsVariant.items, blog: blogVariant.items,
   gallery: galleryVariant, testimonials: testimonialsVariant, seo
 };

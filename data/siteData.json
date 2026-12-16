@@ -227,8 +227,8 @@
               },
               {
                 "id": 2,
-                "image": "/images/kids-learning.webp",
-                "alt": "Children drawing together at colourful tables",
+                "image": "/images/girls-reading.webp",
+                "alt": "Girls reading together in a school library",
                 "badge": "Education for all",
                 "title": "Learning that",
                 "highlight": "opens every door",
@@ -299,14 +299,20 @@
           }
         }
       },
-      "SiteChrome": {
+      "Topbar": {
         "variants": {
-          "NGOHeader1": {
+          "NGOTopbar1": {
             "announcement": "Every $50 you give feeds a child for a month. Be part of the change.",
             "announcementLink": {
               "text": "Donate now",
               "link": "/donate"
-            },
+            }
+          }
+        }
+      },
+      "Navbar": {
+        "variants": {
+          "NGONavbar1": {
             "navLinks": [
               {
                 "name": "Home",
@@ -318,33 +324,27 @@
                 "children": [
                   {
                     "name": "About Us",
-                    "path": "/about",
-                    "desc": "Who we are and what we believe"
+                    "path": "/about"
                   },
                   {
                     "name": "Our Story",
-                    "path": "/our-story",
-                    "desc": "A decade of hope, year by year"
+                    "path": "/our-story"
                   },
                   {
                     "name": "Mission & Vision",
-                    "path": "/mission-vision",
-                    "desc": "The future we are building"
+                    "path": "/mission-vision"
                   },
                   {
                     "name": "Our Team",
-                    "path": "/team",
-                    "desc": "The people behind the work"
+                    "path": "/team"
                   },
                   {
                     "name": "Partners",
-                    "path": "/partners",
-                    "desc": "Organisations who walk with us"
+                    "path": "/partners"
                   },
                   {
                     "name": "Careers",
-                    "path": "/careers",
-                    "desc": "Join the Hope family"
+                    "path": "/careers"
                   }
                 ]
               },
@@ -354,33 +354,27 @@
                 "children": [
                   {
                     "name": "Education",
-                    "path": "/programs/education",
-                    "desc": "Learning for every child"
+                    "path": "/programs/education"
                   },
                   {
                     "name": "Healthcare",
-                    "path": "/programs/healthcare",
-                    "desc": "Camps, checkups and care"
+                    "path": "/programs/healthcare"
                   },
                   {
                     "name": "Women Empowerment",
-                    "path": "/programs/women-empowerment",
-                    "desc": "Skills, savings, leadership"
+                    "path": "/programs/women-empowerment"
                   },
                   {
                     "name": "Green Earth",
-                    "path": "/programs/green-earth",
-                    "desc": "Trees, clean-ups, climate action"
+                    "path": "/programs/green-earth"
                   },
                   {
                     "name": "Food & Nutrition",
-                    "path": "/programs/food-nutrition",
-                    "desc": "No child sleeps hungry"
+                    "path": "/programs/food-nutrition"
                   },
                   {
                     "name": "Skills & Livelihood",
-                    "path": "/programs/skills-livelihood",
-                    "desc": "From training to a steady income"
+                    "path": "/programs/skills-livelihood"
                   }
                 ]
               },
@@ -390,23 +384,19 @@
                 "children": [
                   {
                     "name": "Our Impact",
-                    "path": "/impact",
-                    "desc": "Numbers that matter"
+                    "path": "/impact"
                   },
                   {
                     "name": "Projects",
-                    "path": "/projects",
-                    "desc": "Fund a project directly"
+                    "path": "/projects"
                   },
                   {
                     "name": "Success Stories",
-                    "path": "/success-stories",
-                    "desc": "Lives that changed"
+                    "path": "/success-stories"
                   },
                   {
                     "name": "Reports",
-                    "path": "/reports",
-                    "desc": "Annual reports & transparency"
+                    "path": "/reports"
                   }
                 ]
               },
@@ -416,18 +406,15 @@
                 "children": [
                   {
                     "name": "Volunteer",
-                    "path": "/volunteer",
-                    "desc": "Give your time and skills"
+                    "path": "/volunteer"
                   },
                   {
                     "name": "Sponsor a Child",
-                    "path": "/sponsor-a-child",
-                    "desc": "Change one life, fully"
+                    "path": "/sponsor-a-child"
                   },
                   {
                     "name": "Events",
-                    "path": "/events",
-                    "desc": "Join us on the ground"
+                    "path": "/events"
                   }
                 ]
               },
@@ -437,18 +424,15 @@
                 "children": [
                   {
                     "name": "Blog",
-                    "path": "/blog",
-                    "desc": "Stories & updates"
+                    "path": "/blog"
                   },
                   {
                     "name": "Gallery",
-                    "path": "/gallery",
-                    "desc": "Moments from the field"
+                    "path": "/gallery"
                   },
                   {
                     "name": "Press & Media",
-                    "path": "/media",
-                    "desc": "Press releases and brand kit"
+                    "path": "/media"
                   }
                 ]
               },
@@ -461,7 +445,11 @@
               "text": "Donate Now",
               "link": "/donate"
             }
-          },
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
           "NGOFooter1": {
             "about": "We are a people-powered non-profit helping children learn, women earn, families stay healthy and communities thrive. Every dollar is accounted for, every story is real.",
             "columns": [
@@ -927,7 +915,7 @@
               "title": "Mission &",
               "highlight": "Vision",
               "subtitle": "The purpose that guides every decision we take.",
-              "image": "/images/hero-green-fields.webp"
+              "image": "/images/women-gathering.webp"
             },
             "team": {
               "title": "Meet Our",
@@ -939,7 +927,7 @@
               "title": "Our",
               "highlight": "Partners",
               "subtitle": "Companies, institutions and individuals who make our work possible.",
-              "image": "/images/volunteers-build.webp"
+              "image": "/images/women-craft.webp"
             },
             "careers": {
               "title": "Careers at",
@@ -1541,8 +1529,8 @@
                     }
                   },
                   {
-                    "id": "sanjay-kapoor",
-                    "name": "Sanjay Kapoor",
+                    "id": "sunita-kapoor",
+                    "name": "Sunita Kapoor",
                     "role": "Treasurer",
                     "bio": "Chartered accountant who oversees financial controls and audits.",
                     "image": null,
@@ -1570,8 +1558,8 @@
                     }
                   },
                   {
-                    "id": "arjun-singh",
-                    "name": "Arjun Singh",
+                    "id": "aarti-singh",
+                    "name": "Aarti Singh",
                     "role": "Head of Programs",
                     "bio": "Ensures every project meets quality and outcome targets.",
                     "image": null,
@@ -1594,8 +1582,8 @@
                     }
                   },
                   {
-                    "id": "imran-ali",
-                    "name": "Imran Ali",
+                    "id": "ayesha-ali",
+                    "name": "Ayesha Ali",
                     "role": "Head of Volunteers",
                     "bio": "Recruits, trains and supports our 2,400-strong volunteer network.",
                     "image": null,
@@ -1724,7 +1712,7 @@
                 "category": "Environment",
                 "date": "2026-02-18",
                 "displayDate": "18 Feb 2026",
-                "author": "Arjun Singh",
+                "author": "Aarti Singh",
                 "readTime": "4 min read",
                 "image": "/images/volunteers-cleanup.webp",
                 "excerpt": "How volunteers, schools and panchayats worked together to green a degraded hillside.",
@@ -1749,7 +1737,7 @@
                 "category": "Stories",
                 "date": "2026-03-02",
                 "displayDate": "2 Mar 2026",
-                "author": "Imran Ali",
+                "author": "Ayesha Ali",
                 "readTime": "5 min read",
                 "image": "/images/women-craft.webp",
                 "excerpt": "From a one-room home to a tailoring unit that employs four women: Sunita's story.",
@@ -1778,7 +1766,7 @@
                 "category": "Stories",
                 "date": "2026-03-15",
                 "displayDate": "15 Mar 2026",
-                "author": "Imran Ali",
+                "author": "Ayesha Ali",
                 "readTime": "3 min read",
                 "image": "/images/volunteers-teamwork.webp",
                 "excerpt": "Money matters, but so do time, skills, voice and networks. Here is how you can help.",
@@ -1836,7 +1824,7 @@
                 "category": "Education",
                 "date": "2025-11-20",
                 "displayDate": "20 Nov 2025",
-                "author": "Arjun Singh",
+                "author": "Aarti Singh",
                 "readTime": "5 min read",
                 "image": "/images/science-lab.webp",
                 "excerpt": "Getting a place in college is only the start. Here is the support that keeps students enrolled.",
@@ -2001,7 +1989,7 @@
                 "category": "Environment",
                 "date": "2025-11-08",
                 "displayDate": "8 Nov 2025",
-                "author": "Imran Ali",
+                "author": "Ayesha Ali",
                 "readTime": "4 min read",
                 "image": "/images/garden-visit.webp",
                 "excerpt": "Composting pits, a shared water tank and one stubborn volunteer turned a dump into a vegetable garden.",
@@ -2034,7 +2022,7 @@
                 "category": "Environment",
                 "date": "2025-08-22",
                 "displayDate": "22 Aug 2025",
-                "author": "Imran Ali",
+                "author": "Ayesha Ali",
                 "readTime": "5 min read",
                 "image": "/images/farmers-field.webp",
                 "excerpt": "Farm ponds and drip lines let farmers grow a second crop even when the rains are late.",
@@ -2573,7 +2561,7 @@
               },
               {
                 "src": "/images/volunteers-cleanup.webp",
-                "alt": "Volunteers cleaning up an outdoor space",
+                "alt": "Women planting a sapling together",
                 "category": "Environment",
                 "size": "normal"
               },
@@ -3177,10 +3165,6 @@
               {
                 "text": "Back to Home",
                 "link": "/"
-              },
-              {
-                "text": "Read Success Stories",
-                "link": "/success-stories"
               }
             ]
           }

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Mail, Phone } from "lucide-react";
-import { headerVariant, site, phoneHref, emailHref } from "@/data/siteData";
+import { topbarVariant, site, phoneHref, emailHref } from "@/data/siteData";
 import { SocialLinks } from "./ui/Social";
 
 export const Topbar = () => (
@@ -10,7 +10,7 @@ export const Topbar = () => (
         <a href={phoneHref} className="flex items-center gap-2 hover:text-gold"><Phone className="h-3.5 w-3.5 text-gold" />{site.phone}</a>
         <a href={emailHref} className="flex items-center gap-2 hover:text-gold"><Mail className="h-3.5 w-3.5 text-gold" />{site.email}</a>
       </div>
-      <p className="hidden xl:block">{headerVariant.announcement} <Link href={headerVariant.announcementLink.link} className="font-bold text-gold underline-offset-4 hover:underline">{headerVariant.announcementLink.text}</Link></p>
+      <p className="hidden xl:block">{topbarVariant.announcement} <Link href={topbarVariant.announcementLink.link} className="font-bold text-gold underline-offset-4 hover:underline">{topbarVariant.announcementLink.text}</Link></p>
       <SocialLinks itemClass="!h-7 !w-7 bg-white/10 text-white" />
     </div>
   </div>

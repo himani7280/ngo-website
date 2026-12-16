@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { thankYouVariant as v } from "@/data/siteData";
@@ -17,7 +16,6 @@ export default async function ThankYouPage({ searchParams }: { searchParams: Pro
         <p className="animate-rise mt-6 text-lg leading-relaxed text-ink/75" style={{ animationDelay: ".15s" }}>{msg}</p>
         <div className="animate-rise mt-10 flex flex-wrap justify-center gap-4" style={{ animationDelay: ".3s" }}>
           <Button href={v.buttons[0].link}>{v.buttons[0].text}</Button>
-          <Link href={v.buttons[1].link} className="rounded-full border-2 border-navy/20 px-7 py-3.5 font-bold text-navy transition hover:border-brand hover:text-brand">{v.buttons[1].text}</Link>
         </div>
       </div>
     </section>

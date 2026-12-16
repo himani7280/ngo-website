@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X, HeartHandshake } from "lucide-react";
-import { headerVariant, site, cn } from "@/data/siteData";
+import { navbarVariant, site, cn } from "@/data/siteData";
 import { Button } from "@/components/ui/Button";
 
 export const Navbar = () => {
@@ -23,7 +23,7 @@ export const Navbar = () => {
   useEffect(() => { document.body.style.overflow = open ? "hidden" : ""; }, [open]);
 
   const isActive = (p: string) => (p === "/" ? pathname === "/" : pathname.startsWith(p));
-  const { navLinks, button } = headerVariant;
+  const { navLinks, button } = navbarVariant;
 
   return (
     <header className={cn("sticky top-0 z-50 w-full transition-all duration-500", scrolled ? "bg-white/90 shadow-md backdrop-blur-xl" : "bg-white")}>

@@ -20,7 +20,7 @@ export const Hero = () => {
 
   const s = slides[i];
   return (
-    <section className="relative isolate flex h-[68svh] min-h-[440px] items-center lg:h-[calc(100svh-124px)] lg:min-h-[520px] overflow-hidden bg-ink text-white" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} aria-roledescription="carousel" aria-label="Featured stories">
+    <section className="relative isolate flex h-[52svh] min-h-[380px] max-h-[460px] items-center lg:h-[calc((100svh-124px)*0.88)] lg:min-h-[500px] lg:max-h-[760px] overflow-hidden bg-ink text-white" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} aria-roledescription="carousel" aria-label="Featured stories">
       {slides.map((sl, idx) => (
         <div key={sl.id} aria-hidden={idx !== i} className={cn("absolute inset-0 -z-20 transition-opacity duration-[1400ms]", idx === i ? "opacity-100" : "opacity-0")}>
           <Image src={sl.image} alt={sl.alt} fill priority={idx === 0} sizes="100vw" quality={80} className={cn("object-cover", idx === i && "animate-kenburns")} />
@@ -29,7 +29,7 @@ export const Hero = () => {
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/80 via-ink/35 to-transparent" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/55 via-transparent to-transparent" />
 
-      <div className="container-x py-20 lg:py-28">
+      <div className="container-x py-12 lg:py-28">
         <div key={s.id} className="max-w-3xl">
           <p className="eyebrow animate-rise mb-6 text-gold">{s.badge}</p>
           <h1 className="animate-rise font-bold" style={{ animationDelay: ".1s" }}>

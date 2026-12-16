@@ -60,10 +60,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Essential_grocery_items_packaging_for_Supplyco_Office_(Kanjirappally)_02.jpg"
  },
  "health-checkup": {
-  "title": "File:USMC-110807-M-IX060-220.jpg",
-  "author": "",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:USMC-110807-M-IX060-220.jpg"
+  "title": "File:Measuring for malnutrition in Madhya Pradesh (8816985582).jpg",
+  "author": "DFID - UK Department for International Development",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Measuring_for_malnutrition_in_Madhya_Pradesh_(8816985582).jpg"
  },
  "science-lab": {
   "title": "File:Oavsm3.jpg",
@@ -78,10 +78,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Government_Primary_School,Kharwada_Amona_Bicholim_Goa.jpg"
  },
  "community-meeting": {
-  "title": "File:India 2, GHR 14 (10265551223).jpg",
-  "author": "Trocaire from Ireland",
+  "title": "File:India - Faces - Rural women driving their own change 1 (2229752965).jpg",
+  "author": "McKay Savage from London, UK",
   "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:India_2,_GHR_14_(10265551223).jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:India_-_Faces_-_Rural_women_driving_their_own_change_1_(2229752965).jpg"
  },
  "kids-smiles": {
   "title": "File:Children playing Gandhis monkey.jpg",
@@ -90,10 +90,10 @@
   "source": "https://commons.wikimedia.org/wiki/File:Children_playing_Gandhis_monkey.jpg"
  },
  "volunteers-cleanup": {
-  "title": "File:Beach-cleanup-reusable-bags-no-plastic-bags-by-ocean-blue-project.jpg",
-  "author": "Ocean Blue Project, Inc.",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Beach-cleanup-reusable-bags-no-plastic-bags-by-ocean-blue-project.jpg"
+  "title": "File:India - Kids - Planting trees for her future (4040009491).jpg",
+  "author": "McKay Savage from London, UK",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:India_-_Kids_-_Planting_trees_for_her_future_(4040009491).jpg"
  },
  "farmers-field": {
   "title": "File:Bullock ploughing sowing groundnut blackeyed peas Raichur Karnataka India.jp.jpg",
@@ -102,16 +102,16 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bullock_ploughing_sowing_groundnut_blackeyed_peas_Raichur_Karnataka_India.jp.jpg"
  },
  "volunteers-build": {
-  "title": "File:Habitat for Humanity, 2nd MLG Marines give back to the community 140123-M-IU187-085.jpg",
-  "author": "Lance Cpl. Shawn Valosin",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Habitat_for_Humanity,_2nd_MLG_Marines_give_back_to_the_community_140123-M-IU187-085.jpg"
+  "title": "File:Women planting a tree, Umaria district, MP, India.jpg",
+  "author": "Yann",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Women_planting_a_tree,_Umaria_district,_MP,_India.jpg"
  },
  "volunteers-teamwork": {
-  "title": "File:Great Escape Mustang Sanctuary, Group Excellence, Little Snake Field Office (Colorado) (41406578325).jpg",
-  "author": "mypubliclands",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Great_Escape_Mustang_Sanctuary,_Group_Excellence,_Little_Snake_Field_Office_(Colorado)_(41406578325).jpg"
+  "title": "File:India - Faces - Rural women driving their own change 2 (2229763779).jpg",
+  "author": "McKay Savage from London, UK",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:India_-_Faces_-_Rural_women_driving_their_own_change_2_(2229763779).jpg"
  },
  "women-steps": {
   "title": "File:Women in Udaipur.jpg",
@@ -120,15 +120,21 @@
   "source": "https://commons.wikimedia.org/wiki/File:Women_in_Udaipur.jpg"
  },
  "garden-visit": {
-  "title": "File:Daniel Oerther and study abroad students meeting with small scale farmers in Gujarat India.jpg",
-  "author": "Oertherdb",
+  "title": "File:Women planting a tree, Umaria district, MP, India.jpg",
+  "author": "Yann",
   "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Daniel_Oerther_and_study_abroad_students_meeting_with_small_scale_farmers_in_Gujarat_India.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Women_planting_a_tree,_Umaria_district,_MP,_India.jpg"
  },
  "computer-class": {
   "title": "File:Lha Computer Class.jpg",
   "author": "Lha Charitable Trust",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Lha_Computer_Class.jpg"
+ },
+ "women-gathering": {
+  "title": "File:India - Faces - Rural women driving their own change 2 (2229763779).jpg",
+  "author": "McKay Savage from London, UK",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:India_-_Faces_-_Rural_women_driving_their_own_change_2_(2229763779).jpg"
  }
 }

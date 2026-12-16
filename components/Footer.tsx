@@ -26,7 +26,7 @@ export const Footer = () => (
         ))}
       </div>
 
-      <div className="mt-8 flex flex-col items-center justify-between gap-2 border-t border-white/10 pt-4 text-xs sm:flex-row lg:pr-20">
+      <div className="mt-8 flex flex-col items-center justify-between gap-2 border-t border-white/10 pt-4 pb-28 text-xs sm:flex-row sm:pb-4 sm:pr-40">
         <p>Copyright &copy; {new Date().getFullYear()} {footerVariant.copyright} Powered by <a href="https://lestow.com" target="_blank" rel="noopener noreferrer" className="font-bold text-gold hover:underline">Lestow</a></p>
         <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1">
           {footerVariant.legal.map((l) => <li key={l.path} className="whitespace-nowrap"><Link href={l.path} className="hover:text-gold">{l.name}</Link></li>)}
